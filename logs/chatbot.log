@@ -1,0 +1,104 @@
+INFO 2026-01-05 22:53:50,599 autoreload 5268 11600 Watching for file changes with StatReloader
+INFO 2026-01-05 22:55:07,262 autoreload 5268 11600 C:\chatbot\chat\chat\settings.py changed, reloading.
+INFO 2026-01-05 22:55:09,618 autoreload 13748 20292 Watching for file changes with StatReloader
+INFO 2026-01-05 22:55:25,809 autoreload 13748 20292 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2026-01-05 22:55:27,854 autoreload 20872 6748 Watching for file changes with StatReloader
+INFO 2026-01-05 22:55:45,328 basehttp 20872 9112 "GET / HTTP/1.1" 302 0
+WARNING 2026-01-05 22:55:45,558 base 20872 9112 Session data corrupted
+ERROR 2026-01-05 22:55:45,643 log 20872 9112 Internal Server Error: /login/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 86, in login_view
+    return render(request, "login.html")
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: login.html
+ERROR 2026-01-05 22:55:45,652 basehttp 20872 9112 "GET /login/ HTTP/1.1" 500 92010
+INFO 2026-01-05 22:57:33,833 autoreload 16608 20932 Watching for file changes with StatReloader
+INFO 2026-01-05 22:57:36,809 basehttp 16608 18848 "GET / HTTP/1.1" 302 0
+WARNING 2026-01-05 22:57:36,895 base 16608 18848 Session data corrupted
+ERROR 2026-01-05 22:57:36,990 log 16608 18848 Internal Server Error: /login/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 86, in login_view
+    return render(request, "login.html")
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: login.html
+ERROR 2026-01-05 22:57:36,999 basehttp 16608 18848 "GET /login/ HTTP/1.1" 500 92010
+INFO 2026-01-05 22:59:54,371 autoreload 20176 8272 Watching for file changes with StatReloader
+INFO 2026-01-05 22:59:58,063 autoreload 20176 8272 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2026-01-05 22:59:59,688 autoreload 13612 17740 Watching for file changes with StatReloader
+INFO 2026-01-05 23:00:02,692 basehttp 13612 18344 "GET / HTTP/1.1" 302 0
+WARNING 2026-01-05 23:00:02,772 base 13612 18344 Session data corrupted
+ERROR 2026-01-05 23:00:02,847 log 13612 18344 Internal Server Error: /login/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 86, in login_view
+    return render(request, "login.html")
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: login.html
+ERROR 2026-01-05 23:00:02,853 basehttp 13612 18344 "GET /login/ HTTP/1.1" 500 92010
+INFO 2026-01-05 23:00:22,660 autoreload 13612 17740 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 23:00:24,111 autoreload 13452 17956 Watching for file changes with StatReloader
+INFO 2026-01-05 23:00:28,093 basehttp 13452 19368 "GET / HTTP/1.1" 302 0
+WARNING 2026-01-05 23:00:28,229 base 13452 19368 Session data corrupted
+ERROR 2026-01-05 23:00:28,415 log 13452 19368 Internal Server Error: /login/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 86, in login_view
+    return render(request, "login.html")
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: login.html
+ERROR 2026-01-05 23:00:28,439 basehttp 13452 19368 "GET /login/ HTTP/1.1" 500 92010
+INFO 2026-01-05 23:01:47,761 autoreload 13452 17956 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 23:01:49,216 autoreload 11096 20184 Watching for file changes with StatReloader
+INFO 2026-01-05 23:01:56,209 autoreload 11096 20184 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2026-01-05 23:01:58,083 autoreload 5576 8240 Watching for file changes with StatReloader
+INFO 2026-01-05 23:02:09,786 autoreload 5576 8240 C:\chatbot\chat\chat\settings.py changed, reloading.

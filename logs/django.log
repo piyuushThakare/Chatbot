@@ -1,0 +1,1541 @@
+INFO 2025-12-21 20:22:35,559 autoreload 17224 12500 Watching for file changes with StatReloader
+INFO 2025-12-21 20:22:51,345 autoreload 14040 14360 Watching for file changes with StatReloader
+INFO 2025-12-21 20:22:55,607 basehttp 14040 1628 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 20:22:55,740 basehttp 14040 1628 "GET /api/login/ HTTP/1.1" 200 15563
+WARNING 2025-12-21 20:22:55,925 basehttp 14040 1628 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1886
+WARNING 2025-12-21 20:22:58,983 base 14040 10440 Session data corrupted
+INFO 2025-12-21 20:22:59,057 basehttp 14040 10440 "POST /api/login/ HTTP/1.1" 302 0
+INFO 2025-12-21 20:22:59,234 basehttp 14040 10440 "GET /api/chat/ HTTP/1.1" 200 22055
+WARNING 2025-12-21 20:22:59,310 basehttp 14040 10440 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1886
+WARNING 2025-12-21 20:23:01,362 log 14040 17764 Not Found: /chat_api/
+WARNING 2025-12-21 20:23:01,365 basehttp 14040 17764 "POST /chat_api/ HTTP/1.1" 404 2491
+INFO 2025-12-21 20:24:35,595 autoreload 14040 14360 C:\chatbot\chat\chat\settings.py changed, reloading.
+INFO 2025-12-21 20:24:38,230 autoreload 10140 5136 Watching for file changes with StatReloader
+INFO 2025-12-21 20:24:48,055 autoreload 10140 5136 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-21 20:24:50,661 autoreload 23252 18512 Watching for file changes with StatReloader
+INFO 2025-12-21 20:25:09,682 autoreload 18744 5312 Watching for file changes with StatReloader
+INFO 2025-12-21 20:25:13,868 basehttp 18744 19036 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 20:25:13,984 basehttp 18744 19036 "GET /api/login/ HTTP/1.1" 200 15563
+WARNING 2025-12-21 20:25:14,216 basehttp 18744 19036 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1886
+INFO 2025-12-21 20:25:17,163 basehttp 18744 17624 "POST /api/login/ HTTP/1.1" 302 0
+INFO 2025-12-21 20:25:17,342 basehttp 18744 17624 "GET /api/chat/ HTTP/1.1" 200 22055
+WARNING 2025-12-21 20:25:17,399 basehttp 18744 17624 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1886
+WARNING 2025-12-21 20:25:20,190 log 18744 8056 Not Found: /chat_api/
+WARNING 2025-12-21 20:25:20,192 basehttp 18744 8056 "POST /chat_api/ HTTP/1.1" 404 2491
+INFO 2025-12-21 20:31:28,713 autoreload 18744 5312 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-21 20:31:31,663 autoreload 11476 20332 Watching for file changes with StatReloader
+INFO 2025-12-21 20:31:51,410 autoreload 11476 20332 C:\chatbot\chat\chat\settings.py changed, reloading.
+INFO 2025-12-21 20:31:54,000 autoreload 10076 20204 Watching for file changes with StatReloader
+INFO 2025-12-21 20:32:45,269 autoreload 10076 20204 C:\chatbot\chat\chat\urls.py changed, reloading.
+INFO 2025-12-21 20:32:47,734 autoreload 7476 9068 Watching for file changes with StatReloader
+INFO 2025-12-21 20:33:11,657 autoreload 14216 3572 Watching for file changes with StatReloader
+INFO 2025-12-21 20:33:14,945 basehttp 14216 6476 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 20:33:15,079 basehttp 14216 6476 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-21 20:33:15,258 basehttp 14216 6476 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-21 20:33:17,855 basehttp 14216 12892 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-21 20:33:18,065 basehttp 14216 12892 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-21 20:33:50,463 basehttp 14216 12892 "POST /chat_api/ HTTP/1.1" 200 127
+WARNING 2025-12-21 20:35:07,385 log 14216 12892 Request Timeout: /chat_api/
+WARNING 2025-12-21 20:35:07,389 basehttp 14216 12892 "POST /chat_api/ HTTP/1.1" 408 80
+INFO 2025-12-22 16:56:50,016 autoreload 13052 17660 Watching for file changes with StatReloader
+INFO 2025-12-22 16:56:54,312 basehttp 13052 13404 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 16:56:54,539 basehttp 13052 13404 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 16:56:54,661 basehttp 13052 13404 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2025-12-22 16:56:54,825 log 13052 23192 Not Found: /favicon.ico
+WARNING 2025-12-22 16:56:54,838 basehttp 13052 23192 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2025-12-22 16:56:58,075 basehttp 13052 23192 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 16:56:58,227 basehttp 13052 23192 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-22 16:57:18,636 basehttp 13052 23192 "POST /chat_api/ HTTP/1.1" 200 54
+INFO 2025-12-22 16:57:49,158 basehttp 13052 13772 "POST /chat_api/ HTTP/1.1" 200 207
+INFO 2025-12-22 16:58:38,371 autoreload 13052 17660 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-22 16:58:39,841 autoreload 6776 16548 Watching for file changes with StatReloader
+INFO 2025-12-22 16:58:48,018 basehttp 6776 592 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 16:58:48,091 basehttp 6776 592 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 16:58:48,165 basehttp 6776 592 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 16:58:52,005 basehttp 6776 14140 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 16:58:52,029 basehttp 6776 14140 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-22 16:58:59,377 basehttp 6776 21316 "POST /chat_api/ HTTP/1.1" 200 54
+INFO 2025-12-22 16:59:25,606 basehttp 6776 9780 "POST /chat_api/ HTTP/1.1" 200 188
+INFO 2025-12-22 17:08:03,085 autoreload 6776 16548 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-22 17:08:04,443 autoreload 5504 8984 Watching for file changes with StatReloader
+INFO 2025-12-22 17:08:09,724 basehttp 5504 11084 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:08:09,785 basehttp 5504 11084 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:08:09,904 basehttp 5504 11084 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 17:08:12,164 basehttp 5504 4140 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:08:12,184 basehttp 5504 4140 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-22 17:08:34,062 autoreload 5504 8984 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-22 17:08:37,370 autoreload 7232 5368 Watching for file changes with StatReloader
+INFO 2025-12-22 17:08:41,402 basehttp 7232 3576 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:08:41,476 basehttp 7232 3576 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:08:41,662 basehttp 7232 3576 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 17:08:43,760 basehttp 7232 10940 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:08:43,781 basehttp 7232 10940 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-22 17:08:55,507 basehttp 7232 10940 "POST /chat_api/ HTTP/1.1" 200 128
+WARNING 2025-12-22 17:13:35,791 log 7232 10940 Forbidden (CSRF token from POST incorrect.): /login/
+WARNING 2025-12-22 17:13:35,793 basehttp 7232 10940 "POST /login/ HTTP/1.1" 403 2503
+INFO 2025-12-22 17:27:46,319 autoreload 4596 21972 Watching for file changes with StatReloader
+INFO 2025-12-22 17:27:49,833 basehttp 4596 2380 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:27:49,887 basehttp 4596 2380 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:27:49,971 basehttp 4596 2380 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2025-12-22 17:27:50,145 log 4596 22504 Not Found: /favicon.ico
+WARNING 2025-12-22 17:27:50,147 basehttp 4596 22504 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2025-12-22 17:27:53,255 basehttp 4596 22504 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:27:53,364 basehttp 4596 22504 "GET /chat/ HTTP/1.1" 200 20806
+INFO 2025-12-22 17:28:25,101 basehttp 4596 22504 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-22 17:28:59,922 autoreload 12964 24040 Watching for file changes with StatReloader
+INFO 2025-12-22 17:29:03,353 basehttp 12964 17916 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:29:03,434 basehttp 12964 17916 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:29:03,607 basehttp 12964 17916 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 17:29:06,271 basehttp 12964 9752 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:29:06,291 basehttp 12964 9752 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-22 17:29:13,407 basehttp 12964 9752 "POST /chat_api/ HTTP/1.1" 200 54
+INFO 2025-12-22 17:30:56,104 basehttp 12964 16020 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:30:56,238 basehttp 12964 16020 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:30:56,361 basehttp 12964 16020 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2025-12-22 17:30:56,694 log 12964 24412 Not Found: /favicon.ico
+WARNING 2025-12-22 17:30:56,697 basehttp 12964 24412 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2025-12-22 17:30:58,658 basehttp 12964 24412 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:30:58,680 basehttp 12964 24412 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-22 17:31:19,027 basehttp 12964 24412 "POST /chat_api/ HTTP/1.1" 200 126
+INFO 2025-12-22 17:32:12,959 basehttp 12964 24412 "POST /chat_api/ HTTP/1.1" 200 194
+INFO 2025-12-22 17:37:04,593 autoreload 23404 10120 Watching for file changes with StatReloader
+INFO 2025-12-22 17:37:12,228 basehttp 23404 8740 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:37:12,361 basehttp 23404 8740 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:37:12,545 basehttp 23404 8740 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 17:37:15,522 basehttp 23404 12556 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:37:15,757 basehttp 23404 12556 "GET /chat/ HTTP/1.1" 200 68294
+INFO 2025-12-22 17:40:00,111 basehttp 23404 12556 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:40:00,240 basehttp 23404 12556 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:40:00,564 basehttp 23404 12556 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 17:40:02,992 basehttp 23404 14140 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:40:03,031 basehttp 23404 14140 "GET /chat/ HTTP/1.1" 200 68294
+INFO 2025-12-22 17:40:31,471 basehttp 23404 14140 "GET /chat/ HTTP/1.1" 200 68294
+INFO 2025-12-22 17:40:53,668 basehttp 23404 14140 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:40:53,806 basehttp 23404 14140 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:40:54,090 basehttp 23404 14140 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 17:40:56,599 basehttp 23404 13348 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:40:56,798 basehttp 23404 13348 "GET /chat/ HTTP/1.1" 200 68294
+INFO 2025-12-22 17:40:59,253 basehttp 23404 13348 "GET /chat/ HTTP/1.1" 200 68294
+INFO 2025-12-22 17:40:59,422 basehttp 23404 13348 "GET /chat/ HTTP/1.1" 200 68294
+INFO 2025-12-22 17:40:59,605 basehttp 23404 13348 "GET /chat/ HTTP/1.1" 200 68294
+INFO 2025-12-22 17:40:59,826 basehttp 23404 13348 "GET /chat/ HTTP/1.1" 200 68294
+INFO 2025-12-22 17:41:16,491 autoreload 10800 22296 Watching for file changes with StatReloader
+INFO 2025-12-22 17:41:19,933 basehttp 10800 10592 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 17:41:20,098 basehttp 10800 10592 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 17:41:20,244 basehttp 10800 10592 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 17:41:22,941 basehttp 10800 7100 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 17:41:23,174 basehttp 10800 7100 "GET /chat/ HTTP/1.1" 200 16126
+INFO 2025-12-22 17:41:55,122 basehttp 10800 7100 "POST /chat_api/ HTTP/1.1" 200 127
+INFO 2025-12-22 18:04:27,487 autoreload 24572 14640 Watching for file changes with StatReloader
+INFO 2025-12-22 18:04:30,844 basehttp 24572 9720 "GET / HTTP/1.1" 302 0
+INFO 2025-12-22 18:04:30,967 basehttp 24572 9720 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-22 18:04:31,055 basehttp 24572 9720 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-22 18:04:33,027 basehttp 24572 13924 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-22 18:04:33,148 basehttp 24572 13924 "GET /chat/ HTTP/1.1" 200 43067
+INFO 2025-12-22 18:05:23,472 basehttp 24572 13924 "POST /chat_api/ HTTP/1.1" 200 126
+INFO 2025-12-22 18:06:11,134 basehttp 24572 13924 "POST /chat_api/ HTTP/1.1" 200 246
+INFO 2025-12-22 18:11:03,952 basehttp 24572 13924 "GET /chat/ HTTP/1.1" 200 43067
+INFO 2025-12-23 19:41:24,739 autoreload 11648 18976 Watching for file changes with StatReloader
+INFO 2025-12-23 19:41:29,284 basehttp 11648 25056 "GET / HTTP/1.1" 302 0
+INFO 2025-12-23 19:41:29,508 basehttp 11648 25056 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-23 19:41:29,691 basehttp 11648 25056 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2025-12-23 19:41:30,174 log 11648 7148 Not Found: /favicon.ico
+WARNING 2025-12-23 19:41:30,199 basehttp 11648 7148 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2025-12-23 19:41:33,365 basehttp 11648 7148 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-23 19:41:33,392 basehttp 11648 7148 "GET /chat/ HTTP/1.1" 200 43067
+INFO 2025-12-23 19:42:10,787 basehttp 11648 7148 "POST /chat_api/ HTTP/1.1" 200 126
+WARNING 2025-12-23 19:43:22,735 log 11648 7148 Request Timeout: /chat_api/
+WARNING 2025-12-23 19:43:22,738 basehttp 11648 7148 "POST /chat_api/ HTTP/1.1" 408 80
+WARNING 2025-12-23 19:44:22,802 log 11648 24408 Request Timeout: /chat_api/
+WARNING 2025-12-23 19:44:22,804 basehttp 11648 24408 "POST /chat_api/ HTTP/1.1" 408 80
+INFO 2025-12-23 19:44:44,778 autoreload 8080 12424 Watching for file changes with StatReloader
+INFO 2025-12-23 19:44:49,033 basehttp 8080 1504 "GET / HTTP/1.1" 302 0
+INFO 2025-12-23 19:44:49,141 basehttp 8080 1504 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-23 19:44:49,260 basehttp 8080 1504 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-23 19:44:51,465 basehttp 8080 21536 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-23 19:44:51,663 basehttp 8080 21536 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-23 19:45:49,569 autoreload 8080 12424 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-23 19:45:52,115 autoreload 15084 9120 Watching for file changes with StatReloader
+INFO 2025-12-23 19:46:01,964 autoreload 17040 24208 Watching for file changes with StatReloader
+INFO 2025-12-23 19:46:05,187 basehttp 17040 19052 "GET / HTTP/1.1" 302 0
+INFO 2025-12-23 19:46:05,317 basehttp 17040 19052 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-23 19:46:05,523 basehttp 17040 19052 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-23 19:46:08,756 basehttp 17040 22992 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-23 19:46:08,819 basehttp 17040 22992 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-23 19:46:24,555 basehttp 17040 22992 "POST /chat_api/ HTTP/1.1" 200 127
+WARNING 2025-12-23 19:47:37,051 log 17040 22992 Request Timeout: /chat_api/
+WARNING 2025-12-23 19:47:37,057 basehttp 17040 22992 "POST /chat_api/ HTTP/1.1" 408 80
+INFO 2025-12-23 19:48:02,747 autoreload 17040 24208 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-23 19:48:05,218 autoreload 5812 19244 Watching for file changes with StatReloader
+INFO 2025-12-23 19:48:08,956 basehttp 5812 14348 "GET / HTTP/1.1" 302 0
+INFO 2025-12-23 19:48:09,080 basehttp 5812 14348 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-23 19:48:09,426 basehttp 5812 14348 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-23 19:48:12,737 basehttp 5812 4184 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-23 19:48:12,777 basehttp 5812 4184 "GET /chat/ HTTP/1.1" 200 23429
+WARNING 2025-12-23 19:49:19,096 log 5812 4184 Request Timeout: /chat_api/
+WARNING 2025-12-23 19:49:19,100 basehttp 5812 4184 "POST /chat_api/ HTTP/1.1" 408 80
+INFO 2025-12-23 19:49:26,067 basehttp 5812 25920 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-23 19:49:26,348 basehttp 5812 25920 "GET /chat/ HTTP/1.1" 200 23429
+WARNING 2025-12-23 19:50:19,210 log 5812 12100 Request Timeout: /chat_api/
+INFO 2025-12-23 19:50:19,215 basehttp 5812 12100 - Broken pipe from ('127.0.0.1', 64776)
+WARNING 2025-12-23 19:50:36,484 log 5812 25920 Request Timeout: /chat_api/
+WARNING 2025-12-23 19:50:36,485 basehttp 5812 25920 "POST /chat_api/ HTTP/1.1" 408 80
+WARNING 2025-12-23 19:51:36,535 log 5812 11184 Request Timeout: /chat_api/
+WARNING 2025-12-23 19:51:36,536 basehttp 5812 11184 "POST /chat_api/ HTTP/1.1" 408 80
+INFO 2025-12-28 17:56:00,665 autoreload 10332 13232 Watching for file changes with StatReloader
+INFO 2025-12-28 17:56:05,173 basehttp 10332 4032 "GET / HTTP/1.1" 302 0
+INFO 2025-12-28 17:56:05,578 basehttp 10332 4032 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-28 17:56:05,737 basehttp 10332 4032 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2025-12-28 17:56:07,053 log 10332 12308 Not Found: /favicon.ico
+WARNING 2025-12-28 17:56:07,055 basehttp 10332 12308 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2025-12-28 17:56:09,493 basehttp 10332 12308 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-28 17:56:09,889 basehttp 10332 12308 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-30 14:50:12,971 autoreload 14836 18492 Watching for file changes with StatReloader
+INFO 2025-12-30 14:50:17,179 basehttp 14836 12552 "GET / HTTP/1.1" 302 0
+INFO 2025-12-30 14:50:17,501 basehttp 14836 12552 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-30 14:50:17,590 basehttp 14836 12552 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-30 14:50:20,663 basehttp 14836 4384 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-30 14:50:20,848 basehttp 14836 4384 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-30 14:50:58,858 basehttp 14836 4384 "POST /chat_api/ HTTP/1.1" 200 126
+INFO 2025-12-30 14:51:47,257 autoreload 14836 18492 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-30 14:51:50,126 autoreload 18560 3856 Watching for file changes with StatReloader
+INFO 2025-12-30 14:51:53,515 basehttp 18560 19836 "GET / HTTP/1.1" 302 0
+INFO 2025-12-30 14:51:53,663 basehttp 18560 19836 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-30 14:51:54,146 basehttp 18560 19836 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-30 14:51:56,794 basehttp 18560 11072 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-30 14:51:56,862 basehttp 18560 11072 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-30 14:52:15,554 basehttp 18560 11072 "POST /chat_api/ HTTP/1.1" 200 126
+INFO 2025-12-30 14:52:22,856 basehttp 18560 11072 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-30 14:52:37,067 basehttp 18560 11072 "POST /chat_api/ HTTP/1.1" 200 126
+WARNING 2025-12-30 14:53:48,336 log 18560 11072 Request Timeout: /chat_api/
+WARNING 2025-12-30 14:53:48,342 basehttp 18560 11072 "POST /chat_api/ HTTP/1.1" 408 80
+WARNING 2025-12-30 14:54:48,396 log 18560 6156 Request Timeout: /chat_api/
+WARNING 2025-12-30 14:54:48,397 basehttp 18560 6156 "POST /chat_api/ HTTP/1.1" 408 80
+INFO 2025-12-30 15:49:02,431 autoreload 18560 3856 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-30 15:49:05,088 autoreload 5164 2544 Watching for file changes with StatReloader
+INFO 2025-12-30 15:52:22,340 autoreload 15888 1800 Watching for file changes with StatReloader
+INFO 2025-12-30 15:52:59,429 autoreload 15888 1800 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-30 15:53:01,589 autoreload 15560 12764 Watching for file changes with StatReloader
+INFO 2025-12-30 15:53:06,357 basehttp 15560 10692 "GET / HTTP/1.1" 302 0
+INFO 2025-12-30 15:53:06,498 basehttp 15560 10692 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-30 15:53:06,675 basehttp 15560 10692 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-30 15:53:10,067 basehttp 15560 6484 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-30 15:53:10,239 basehttp 15560 6484 "GET /chat/ HTTP/1.1" 200 22839
+INFO 2025-12-30 15:53:44,837 basehttp 15560 6484 "POST /api/chat/ HTTP/1.1" 200 126
+INFO 2025-12-30 15:54:26,159 basehttp 15560 6484 "POST /api/chat/ HTTP/1.1" 200 239
+INFO 2025-12-30 16:05:30,144 autoreload 15560 12764 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-30 16:05:31,833 autoreload 13760 6508 Watching for file changes with StatReloader
+INFO 2025-12-30 16:06:38,304 autoreload 5828 17600 Watching for file changes with StatReloader
+INFO 2025-12-30 16:08:02,403 autoreload 5828 17600 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-30 16:08:04,383 autoreload 3232 19344 Watching for file changes with StatReloader
+INFO 2025-12-30 16:08:23,300 autoreload 13696 16972 Watching for file changes with StatReloader
+WARNING 2025-12-30 16:08:29,863 log 13696 7876 Not Found: /
+WARNING 2025-12-30 16:08:29,865 basehttp 13696 7876 "GET / HTTP/1.1" 404 3004
+INFO 2025-12-30 16:08:53,323 autoreload 13696 16972 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-30 16:08:54,851 autoreload 15452 16612 Watching for file changes with StatReloader
+INFO 2025-12-30 16:09:00,359 autoreload 15452 16612 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-30 16:09:01,776 autoreload 14976 6692 Watching for file changes with StatReloader
+INFO 2025-12-31 13:45:13,927 autoreload 1212 3124 Watching for file changes with StatReloader
+INFO 2025-12-31 14:11:00,735 autoreload 14664 12616 Watching for file changes with StatReloader
+INFO 2025-12-31 14:11:09,216 basehttp 14664 4772 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 14:11:09,419 basehttp 14664 4772 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 14:11:09,537 basehttp 14664 4772 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2025-12-31 14:11:09,756 log 14664 12452 Not Found: /favicon.ico
+WARNING 2025-12-31 14:11:09,769 basehttp 14664 12452 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2025-12-31 14:11:11,760 basehttp 14664 12452 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 14:11:11,844 basehttp 14664 12452 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 14:11:19,381 basehttp 14664 12452 "POST /chat_api/ HTTP/1.1" 200 288
+INFO 2025-12-31 14:15:04,397 autoreload 8932 3720 Watching for file changes with StatReloader
+INFO 2025-12-31 14:49:37,673 autoreload 20788 1628 Watching for file changes with StatReloader
+INFO 2025-12-31 14:52:43,803 autoreload 20788 1628 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 14:52:46,613 autoreload 14756 9508 Watching for file changes with StatReloader
+INFO 2025-12-31 14:52:51,168 autoreload 14756 9508 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 14:52:53,748 autoreload 18940 5276 Watching for file changes with StatReloader
+INFO 2025-12-31 15:01:13,795 autoreload 18940 5276 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:01:15,689 autoreload 8784 7280 Watching for file changes with StatReloader
+INFO 2025-12-31 15:02:12,836 autoreload 8784 7280 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 15:02:14,615 autoreload 11788 1912 Watching for file changes with StatReloader
+INFO 2025-12-31 15:02:28,208 autoreload 12112 4920 Watching for file changes with StatReloader
+INFO 2025-12-31 15:02:50,400 autoreload 12112 4920 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:02:51,813 autoreload 12436 19972 Watching for file changes with StatReloader
+INFO 2025-12-31 15:03:42,118 autoreload 12436 19972 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:03:43,571 autoreload 11872 9608 Watching for file changes with StatReloader
+INFO 2025-12-31 15:04:52,125 autoreload 11872 9608 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 15:04:53,924 autoreload 20320 16108 Watching for file changes with StatReloader
+INFO 2025-12-31 15:05:03,488 autoreload 20320 16108 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:05:05,069 autoreload 152 4932 Watching for file changes with StatReloader
+INFO 2025-12-31 15:05:09,920 basehttp 152 13332 "GET / HTTP/1.1" 200 23429
+INFO 2025-12-31 15:05:12,062 basehttp 152 13332 "POST /chat_api/ HTTP/1.1" 200 25
+INFO 2025-12-31 15:05:14,552 basehttp 152 13332 "POST /chat_api/ HTTP/1.1" 200 25
+INFO 2025-12-31 15:06:14,437 autoreload 152 4932 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 15:06:16,340 autoreload 18852 3408 Watching for file changes with StatReloader
+INFO 2025-12-31 15:06:22,932 autoreload 18852 3408 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:06:24,424 autoreload 2348 2476 Watching for file changes with StatReloader
+INFO 2025-12-31 15:06:29,725 autoreload 2348 2476 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:06:31,460 autoreload 12416 11736 Watching for file changes with StatReloader
+INFO 2025-12-31 15:07:30,322 autoreload 10948 21468 Watching for file changes with StatReloader
+INFO 2025-12-31 15:07:37,314 basehttp 10948 18660 "GET / HTTP/1.1" 200 15559
+WARNING 2025-12-31 15:07:37,537 basehttp 10948 18660 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 15:07:39,097 basehttp 10948 15860 "POST / HTTP/1.1" 302 0
+INFO 2025-12-31 15:07:39,117 basehttp 10948 15860 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 15:07:39,153 basehttp 10948 15860 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 15:07:40,760 basehttp 10948 16412 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 15:07:40,775 basehttp 10948 16412 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 15:07:40,815 basehttp 10948 16412 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 15:07:44,004 basehttp 10948 18960 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 15:07:44,025 basehttp 10948 18960 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 15:07:44,054 basehttp 10948 18960 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 15:07:57,065 basehttp 10948 15972 "GET /signup/ HTTP/1.1" 200 12944
+WARNING 2025-12-31 15:07:57,107 basehttp 10948 15972 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+ERROR 2025-12-31 15:08:45,057 log 10948 3672 Internal Server Error: /signup/
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 25, in signup_view
+    user = User.objects.create_user(username=username, email=email, password=password)
+  File "C:\chatbot\.venv\lib\site-packages\django\contrib\auth\models.py", line 175, in create_user
+    return self._create_user(username, email, password, **extra_fields)
+  File "C:\chatbot\.venv\lib\site-packages\django\contrib\auth\models.py", line 162, in _create_user
+    user = self._create_user_object(username, email, password, **extra_fields)
+  File "C:\chatbot\.venv\lib\site-packages\django\contrib\auth\models.py", line 145, in _create_user_object
+    raise ValueError("The given username must be set")
+ValueError: The given username must be set
+ERROR 2025-12-31 15:08:45,063 basehttp 10948 3672 "POST /signup/ HTTP/1.1" 500 82720
+INFO 2025-12-31 15:09:47,623 autoreload 10948 21468 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 15:09:49,360 autoreload 14068 20904 Watching for file changes with StatReloader
+INFO 2025-12-31 15:09:57,901 autoreload 14068 20904 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:09:59,679 autoreload 13536 3316 Watching for file changes with StatReloader
+INFO 2025-12-31 15:10:41,098 autoreload 6092 19804 Watching for file changes with StatReloader
+ERROR 2025-12-31 15:10:48,299 log 6092 17724 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 53, in home_view
+    return render(request, 'home.html')
+  File "C:\chatbot\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+ERROR 2025-12-31 15:10:48,306 basehttp 6092 17724 "GET / HTTP/1.1" 500 80315
+INFO 2025-12-31 15:11:17,322 autoreload 6092 19804 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:11:19,121 autoreload 2392 11180 Watching for file changes with StatReloader
+INFO 2025-12-31 15:12:50,778 autoreload 2392 11180 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2025-12-31 15:12:52,195 autoreload 20256 3644 Watching for file changes with StatReloader
+ERROR 2025-12-31 15:12:55,985 log 20256 8500 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 53, in home_view
+    return render(request, 'home.html')
+  File "C:\chatbot\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+ERROR 2025-12-31 15:12:55,990 basehttp 20256 8500 "GET / HTTP/1.1" 500 80315
+INFO 2025-12-31 15:18:24,721 autoreload 20256 3644 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 15:18:26,391 autoreload 9776 4824 Watching for file changes with StatReloader
+INFO 2025-12-31 15:19:40,884 autoreload 9776 4824 C:\chatbot\chat\neuro\apps.py changed, reloading.
+INFO 2025-12-31 15:20:05,545 autoreload 15596 6656 Watching for file changes with StatReloader
+INFO 2025-12-31 15:20:16,089 basehttp 15596 1144 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 15:20:16,268 basehttp 15596 1144 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 15:20:16,319 basehttp 15596 1144 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 15:20:18,294 basehttp 15596 16104 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 15:20:18,316 basehttp 15596 16104 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 15:20:46,711 basehttp 15596 16104 "POST /chat_api/ HTTP/1.1" 200 127
+INFO 2025-12-31 15:29:43,619 autoreload 15596 6656 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 15:29:45,400 autoreload 20388 9652 Watching for file changes with StatReloader
+INFO 2025-12-31 16:10:10,682 autoreload 7628 11104 Watching for file changes with StatReloader
+INFO 2025-12-31 16:10:20,085 basehttp 7628 10716 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 16:10:20,145 basehttp 7628 10716 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 16:10:20,278 basehttp 7628 10716 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 16:10:22,440 basehttp 7628 10236 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 16:10:22,459 basehttp 7628 10236 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 16:10:43,145 basehttp 7628 10236 "POST /chat_api/ HTTP/1.1" 200 148
+INFO 2025-12-31 16:11:34,146 autoreload 7628 11104 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 16:11:35,254 autoreload 13488 20716 Watching for file changes with StatReloader
+INFO 2025-12-31 16:12:17,625 autoreload 9648 19968 Watching for file changes with StatReloader
+INFO 2025-12-31 16:12:27,027 basehttp 9648 4204 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 16:12:27,080 basehttp 9648 4204 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 16:12:27,205 basehttp 9648 4204 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 16:12:53,738 basehttp 9648 8756 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 16:12:53,790 basehttp 9648 8756 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 16:12:53,878 basehttp 9648 8756 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 16:12:56,554 basehttp 9648 11136 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 16:12:56,577 basehttp 9648 11136 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 16:13:10,814 basehttp 9648 11136 "POST /chat_api/ HTTP/1.1" 200 163
+WARNING 2025-12-31 16:13:49,539 log 9648 11136 Request Timeout: /chat_api/
+WARNING 2025-12-31 16:13:49,542 basehttp 9648 11136 "POST /chat_api/ HTTP/1.1" 408 93
+WARNING 2025-12-31 16:14:19,633 log 9648 2436 Request Timeout: /chat_api/
+WARNING 2025-12-31 16:14:19,644 basehttp 9648 2436 "POST /chat_api/ HTTP/1.1" 408 93
+WARNING 2025-12-31 16:14:49,758 log 9648 8204 Request Timeout: /chat_api/
+WARNING 2025-12-31 16:14:49,763 basehttp 9648 8204 "POST /chat_api/ HTTP/1.1" 408 93
+INFO 2025-12-31 16:15:12,397 autoreload 9648 19968 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 16:15:13,702 autoreload 2568 3000 Watching for file changes with StatReloader
+INFO 2025-12-31 16:15:22,513 autoreload 12420 12292 Watching for file changes with StatReloader
+INFO 2025-12-31 16:15:33,133 basehttp 12420 16844 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 16:15:33,195 basehttp 12420 16844 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 16:15:33,282 basehttp 12420 16844 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 16:15:35,135 basehttp 12420 16608 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 16:15:35,156 basehttp 12420 16608 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 16:15:41,395 basehttp 12420 16608 "POST /chat_api/ HTTP/1.1" 200 66
+INFO 2025-12-31 16:15:56,077 basehttp 12420 16608 "POST /chat_api/ HTTP/1.1" 200 518
+INFO 2025-12-31 16:16:10,718 basehttp 12420 16608 "POST /chat_api/ HTTP/1.1" 200 208
+INFO 2025-12-31 16:16:29,564 basehttp 12420 16608 "POST /chat_api/ HTTP/1.1" 200 87
+INFO 2025-12-31 16:18:27,614 autoreload 12420 12292 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 16:18:28,739 autoreload 8336 9916 Watching for file changes with StatReloader
+INFO 2025-12-31 16:18:31,800 basehttp 8336 18928 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 16:18:31,857 basehttp 8336 18928 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 16:18:31,976 basehttp 8336 18928 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 16:18:33,807 basehttp 8336 19704 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 16:18:33,831 basehttp 8336 19704 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 16:18:49,062 basehttp 8336 19704 "POST /chat_api/ HTTP/1.1" 200 190
+INFO 2025-12-31 16:19:17,831 basehttp 8336 19704 "POST /chat_api/ HTTP/1.1" 200 227
+INFO 2025-12-31 16:19:39,514 autoreload 8336 9916 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 16:19:40,627 autoreload 10028 7680 Watching for file changes with StatReloader
+INFO 2025-12-31 16:19:43,726 basehttp 10028 2640 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 16:19:43,791 basehttp 10028 2640 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 16:19:43,897 basehttp 10028 2640 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 16:19:46,143 basehttp 10028 4148 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 16:19:46,161 basehttp 10028 4148 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 16:20:04,525 autoreload 10028 7680 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 16:20:09,456 autoreload 1504 8412 Watching for file changes with StatReloader
+INFO 2025-12-31 16:20:12,808 basehttp 1504 19400 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 16:20:12,878 basehttp 1504 19400 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 16:20:12,941 basehttp 1504 19400 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 16:20:15,235 basehttp 1504 6752 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 16:20:15,257 basehttp 1504 6752 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 16:20:29,662 basehttp 1504 6752 "POST /chat_api/ HTTP/1.1" 200 173
+INFO 2025-12-31 16:20:47,548 basehttp 1504 6752 "POST /chat_api/ HTTP/1.1" 200 163
+INFO 2025-12-31 20:49:37,082 autoreload 12760 16516 Watching for file changes with StatReloader
+INFO 2025-12-31 20:49:41,200 basehttp 12760 2844 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 20:49:41,808 basehttp 12760 2844 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 20:49:42,000 basehttp 12760 2844 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2025-12-31 20:49:42,315 log 12760 9684 Not Found: /favicon.ico
+WARNING 2025-12-31 20:49:42,333 basehttp 12760 9684 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2025-12-31 20:49:44,471 basehttp 12760 9684 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 20:49:44,658 basehttp 12760 9684 "GET /chat/ HTTP/1.1" 200 23429
+WARNING 2025-12-31 20:50:08,062 log 12760 18064 Request Timeout: /chat_api/
+WARNING 2025-12-31 20:50:08,064 basehttp 12760 18064 "POST /chat_api/ HTTP/1.1" 408 94
+INFO 2025-12-31 20:50:59,777 autoreload 12760 16516 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 20:51:02,916 autoreload 21124 11796 Watching for file changes with StatReloader
+INFO 2025-12-31 20:51:07,747 basehttp 21124 7724 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 20:51:07,854 basehttp 21124 7724 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 20:51:08,046 basehttp 21124 7724 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 20:51:10,303 basehttp 21124 11116 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 20:51:10,338 basehttp 21124 11116 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 20:51:28,585 basehttp 21124 11116 "POST /chat_api/ HTTP/1.1" 200 198
+WARNING 2025-12-31 20:52:02,218 log 21124 11116 Request Timeout: /chat_api/
+WARNING 2025-12-31 20:52:02,229 basehttp 21124 11116 "POST /chat_api/ HTTP/1.1" 408 94
+WARNING 2025-12-31 20:52:22,345 log 21124 14784 Request Timeout: /chat_api/
+WARNING 2025-12-31 20:52:22,380 basehttp 21124 14784 "POST /chat_api/ HTTP/1.1" 408 94
+WARNING 2025-12-31 20:52:42,555 log 21124 2360 Request Timeout: /chat_api/
+WARNING 2025-12-31 20:52:42,559 basehttp 21124 2360 "POST /chat_api/ HTTP/1.1" 408 94
+INFO 2025-12-31 20:54:04,575 autoreload 21124 11796 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 20:54:06,863 autoreload 20188 18672 Watching for file changes with StatReloader
+INFO 2025-12-31 20:54:12,185 basehttp 20188 6384 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 20:54:12,324 basehttp 20188 6384 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 20:54:12,511 basehttp 20188 6384 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 20:54:16,094 basehttp 20188 21148 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 20:54:16,148 basehttp 20188 21148 "GET /chat/ HTTP/1.1" 200 23429
+INFO 2025-12-31 20:54:42,948 basehttp 20188 21148 "POST /chat_api/ HTTP/1.1" 200 265
+INFO 2025-12-31 20:55:06,386 basehttp 20188 21148 "POST /chat_api/ HTTP/1.1" 200 169
+INFO 2025-12-31 20:56:36,943 basehttp 20188 21148 "POST /chat_api/ HTTP/1.1" 200 771
+INFO 2025-12-31 21:05:34,187 basehttp 20188 9360 "POST /chat_api/ HTTP/1.1" 200 397
+INFO 2025-12-31 21:06:37,296 basehttp 20188 9360 "POST /chat_api/ HTTP/1.1" 200 455
+INFO 2025-12-31 21:14:36,559 autoreload 8084 10440 Watching for file changes with StatReloader
+INFO 2025-12-31 21:14:43,945 basehttp 8084 10588 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 21:14:44,006 basehttp 8084 10588 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 21:14:44,169 basehttp 8084 10588 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 21:14:47,033 basehttp 8084 4604 "POST /login/ HTTP/1.1" 302 0
+ERROR 2025-12-31 21:14:47,592 log 8084 4604 Internal Server Error: /chat/
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 63, in chat_page
+    return render(request, "chat.html", {
+  File "C:\chatbot\.venv\lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+  File "C:\chatbot\.venv\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\chatbot\.venv\lib\site-packages\django\template\base.py", line 197, in compile_nodelist
+    nodelist = parser.parse()
+  File "C:\chatbot\.venv\lib\site-packages\django\template\base.py", line 490, in parse
+    raise self.error(token, e)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\base.py", line 488, in parse
+    filter_expression = self.compile_filter(token.contents)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\base.py", line 610, in compile_filter
+    return FilterExpression(token, self)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\base.py", line 706, in __init__
+    filter_func = parser.find_filter(filter_name)
+  File "C:\chatbot\.venv\lib\site-packages\django\template\base.py", line 616, in find_filter
+    raise TemplateSyntaxError("Invalid filter: '%s'" % filter_name)
+django.template.exceptions.TemplateSyntaxError: Invalid filter: 'split'
+ERROR 2025-12-31 21:14:47,599 basehttp 8084 4604 "GET /chat/ HTTP/1.1" 500 161313
+INFO 2025-12-31 21:22:54,443 autoreload 8084 10440 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 21:22:56,079 autoreload 20168 13076 Watching for file changes with StatReloader
+INFO 2025-12-31 21:23:29,444 autoreload 4240 20836 Watching for file changes with StatReloader
+INFO 2025-12-31 21:23:37,559 basehttp 4240 8524 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 21:23:37,641 basehttp 4240 8524 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 21:23:37,748 basehttp 4240 8524 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 21:24:27,071 basehttp 4240 4248 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 21:24:27,180 basehttp 4240 4248 "GET /chat/ HTTP/1.1" 200 34753
+INFO 2025-12-31 21:25:02,801 basehttp 4240 4248 "POST /chat_api/ HTTP/1.1" 200 270
+INFO 2025-12-31 21:28:17,380 autoreload 15752 9132 Watching for file changes with StatReloader
+INFO 2025-12-31 21:28:20,598 basehttp 15752 6684 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 21:28:20,683 basehttp 15752 6684 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 21:28:20,817 basehttp 15752 6684 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 21:28:27,841 basehttp 15752 19164 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 21:28:28,051 basehttp 15752 19164 "GET /chat/ HTTP/1.1" 200 34721
+INFO 2025-12-31 21:28:39,390 basehttp 15752 19164 "GET /chat/ HTTP/1.1" 200 34721
+INFO 2025-12-31 21:28:43,679 basehttp 15752 19164 "GET /chat/ HTTP/1.1" 200 34753
+INFO 2025-12-31 21:56:29,423 autoreload 2212 6216 Watching for file changes with StatReloader
+INFO 2025-12-31 21:56:34,280 basehttp 2212 14316 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 21:56:34,400 basehttp 2212 14316 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 21:56:34,721 basehttp 2212 14316 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 21:56:37,233 basehttp 2212 4336 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 21:56:37,400 basehttp 2212 4336 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2025-12-31 21:57:12,542 basehttp 2212 4336 "POST /chat_api/ HTTP/1.1" 200 276
+INFO 2025-12-31 21:58:05,044 basehttp 2212 13920 "GET /logout/ HTTP/1.1" 302 0
+INFO 2025-12-31 21:58:05,084 basehttp 2212 13920 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 21:58:05,153 basehttp 2212 13920 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 21:58:08,172 basehttp 2212 15040 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 21:58:08,214 basehttp 2212 15040 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2025-12-31 21:58:44,262 basehttp 2212 4336 "POST /chat_api/ HTTP/1.1" 200 881
+INFO 2025-12-31 21:58:55,415 basehttp 2212 15040 "POST /chat_api/ HTTP/1.1" 200 165
+INFO 2025-12-31 22:00:09,344 basehttp 2212 15040 "POST /chat_api/ HTTP/1.1" 200 390
+INFO 2025-12-31 22:03:46,785 basehttp 2212 15040 "POST /chat_api/ HTTP/1.1" 200 1107
+INFO 2025-12-31 22:10:38,259 autoreload 2212 6216 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 22:10:40,664 autoreload 8784 10104 Watching for file changes with StatReloader
+INFO 2025-12-31 22:10:46,247 autoreload 8784 10104 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2025-12-31 22:10:48,337 autoreload 13004 6212 Watching for file changes with StatReloader
+INFO 2025-12-31 22:10:53,032 basehttp 13004 7332 "GET / HTTP/1.1" 302 0
+INFO 2025-12-31 22:10:53,210 basehttp 13004 7332 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2025-12-31 22:10:53,499 basehttp 13004 7332 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2025-12-31 22:10:55,835 basehttp 13004 20240 "POST /login/ HTTP/1.1" 302 0
+INFO 2025-12-31 22:10:55,879 basehttp 13004 20240 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 12:24:09,244 autoreload 636 9936 Watching for file changes with StatReloader
+INFO 2026-01-01 12:24:15,536 basehttp 636 2336 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 12:24:15,707 basehttp 636 2336 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 12:24:15,870 basehttp 636 2336 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 12:24:24,947 basehttp 636 16152 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 12:24:24,991 basehttp 636 16152 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 12:27:22,480 basehttp 636 16584 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 12:27:54,946 autoreload 20096 19532 Watching for file changes with StatReloader
+INFO 2026-01-01 12:27:57,431 basehttp 20096 11612 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 12:27:57,610 basehttp 20096 11612 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 12:27:57,882 basehttp 20096 11612 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 12:28:01,126 basehttp 20096 15984 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 12:28:01,176 basehttp 20096 15984 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 12:28:17,557 basehttp 20096 15984 "POST /chat_api/ HTTP/1.1" 200 175
+INFO 2026-01-01 12:30:34,137 autoreload 20096 19532 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-01 12:30:36,469 autoreload 316 3736 Watching for file changes with StatReloader
+INFO 2026-01-01 12:30:46,264 autoreload 11504 10088 Watching for file changes with StatReloader
+INFO 2026-01-01 12:30:50,657 basehttp 11504 14960 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 12:30:50,790 basehttp 11504 14960 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 12:30:50,999 basehttp 11504 14960 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 12:30:53,718 basehttp 11504 11852 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 12:30:53,765 basehttp 11504 11852 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 12:31:10,676 basehttp 11504 11852 "POST /chat_api/ HTTP/1.1" 200 163
+WARNING 2026-01-01 12:31:49,598 log 11504 11852 Request Timeout: /chat_api/
+WARNING 2026-01-01 12:31:49,600 basehttp 11504 11852 "POST /chat_api/ HTTP/1.1" 408 112
+WARNING 2026-01-01 12:32:19,654 log 11504 17432 Request Timeout: /chat_api/
+WARNING 2026-01-01 12:32:19,664 basehttp 11504 17432 "POST /chat_api/ HTTP/1.1" 408 112
+INFO 2026-01-01 12:36:42,212 autoreload 4372 20300 Watching for file changes with StatReloader
+INFO 2026-01-01 12:36:50,292 basehttp 4372 20304 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 12:36:50,452 basehttp 4372 20304 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 12:36:50,654 basehttp 4372 20304 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 12:36:53,145 basehttp 4372 13336 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 12:36:53,181 basehttp 4372 13336 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 12:37:02,477 basehttp 4372 13336 "POST /chat_api/ HTTP/1.1" 200 68
+INFO 2026-01-01 12:37:23,436 basehttp 4372 9928 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 12:37:24,266 basehttp 4372 13336 - Broken pipe from ('127.0.0.1', 61193)
+INFO 2026-01-01 12:37:26,633 basehttp 4372 9928 "POST /chat_api/ HTTP/1.1" 200 66
+INFO 2026-01-01 12:37:39,279 basehttp 4372 9928 "POST /chat_api/ HTTP/1.1" 200 375
+INFO 2026-01-01 12:37:57,030 basehttp 4372 9928 "POST /chat_api/ HTTP/1.1" 200 134
+INFO 2026-01-01 12:38:17,887 basehttp 4372 9928 "POST /chat_api/ HTTP/1.1" 200 393
+INFO 2026-01-01 13:50:32,265 autoreload 12804 19876 Watching for file changes with StatReloader
+INFO 2026-01-01 13:50:38,713 basehttp 12804 9108 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 13:50:39,004 basehttp 12804 9108 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 13:50:39,189 basehttp 12804 9108 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 13:50:41,817 basehttp 12804 8188 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 13:50:42,061 basehttp 12804 8188 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 13:54:11,924 log 12804 8188 Request Timeout: /chat_api/
+WARNING 2026-01-01 13:54:11,926 basehttp 12804 8188 "POST /chat_api/ HTTP/1.1" 408 115
+WARNING 2026-01-01 13:54:36,966 log 12804 22440 Request Timeout: /chat_api/
+WARNING 2026-01-01 13:54:36,969 basehttp 12804 22440 "POST /chat_api/ HTTP/1.1" 408 115
+INFO 2026-01-01 13:55:48,455 autoreload 8652 22164 Watching for file changes with StatReloader
+INFO 2026-01-01 13:57:04,166 autoreload 8652 22164 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-01 13:57:06,848 autoreload 4388 21572 Watching for file changes with StatReloader
+INFO 2026-01-01 14:00:32,618 basehttp 4388 21952 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 14:00:32,816 basehttp 4388 21952 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 14:00:33,050 basehttp 4388 21952 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 14:00:36,102 basehttp 4388 23256 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 14:00:36,151 basehttp 4388 23256 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 14:01:46,568 log 4388 23256 Request Timeout: /chat_api/
+WARNING 2026-01-01 14:01:46,590 basehttp 4388 23256 "POST /chat_api/ HTTP/1.1" 408 202
+INFO 2026-01-01 14:02:40,344 autoreload 4388 21572 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-01 14:02:44,650 autoreload 22984 2920 Watching for file changes with StatReloader
+INFO 2026-01-01 14:02:48,206 basehttp 22984 21744 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 14:02:48,361 basehttp 22984 21744 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 14:02:49,096 basehttp 22984 21744 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 14:02:52,174 basehttp 22984 22612 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 14:02:52,321 basehttp 22984 22612 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 14:03:25,453 log 22984 22612 Request Timeout: /chat_api/
+WARNING 2026-01-01 14:03:25,460 basehttp 22984 22612 "POST /chat_api/ HTTP/1.1" 408 172
+WARNING 2026-01-01 14:03:55,732 log 22984 22040 Request Timeout: /chat_api/
+WARNING 2026-01-01 14:03:55,754 basehttp 22984 22040 "POST /chat_api/ HTTP/1.1" 408 172
+WARNING 2026-01-01 14:04:25,953 log 22984 22648 Request Timeout: /chat_api/
+WARNING 2026-01-01 14:04:25,967 basehttp 22984 22648 "POST /chat_api/ HTTP/1.1" 408 172
+WARNING 2026-01-01 14:09:45,341 log 22984 22648 Request Timeout: /chat_api/
+WARNING 2026-01-01 14:09:45,343 basehttp 22984 22648 "POST /chat_api/ HTTP/1.1" 408 172
+WARNING 2026-01-01 14:10:15,541 log 22984 8976 Request Timeout: /chat_api/
+WARNING 2026-01-01 14:10:15,544 basehttp 22984 8976 "POST /chat_api/ HTTP/1.1" 408 172
+INFO 2026-01-01 16:10:10,137 autoreload 3880 9048 Watching for file changes with StatReloader
+INFO 2026-01-01 16:10:17,833 basehttp 3880 6548 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 16:10:17,929 basehttp 3880 6548 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 16:10:18,144 basehttp 3880 6548 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-01 16:10:18,410 log 3880 19276 Not Found: /favicon.ico
+WARNING 2026-01-01 16:10:18,437 basehttp 3880 19276 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-01 16:10:25,762 basehttp 3880 19276 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 16:10:25,805 basehttp 3880 19276 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 16:10:58,132 log 3880 19276 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:10:58,146 basehttp 3880 19276 "POST /chat_api/ HTTP/1.1" 408 172
+WARNING 2026-01-01 16:11:28,240 log 3880 14572 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:11:28,260 basehttp 3880 14572 "POST /chat_api/ HTTP/1.1" 408 172
+INFO 2026-01-01 16:11:55,950 autoreload 3880 9048 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-01 16:11:59,314 autoreload 22212 2644 Watching for file changes with StatReloader
+INFO 2026-01-01 16:12:05,173 basehttp 22212 20208 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 16:12:05,372 basehttp 22212 20208 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 16:12:05,664 basehttp 22212 20208 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 16:12:09,447 basehttp 22212 3124 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 16:12:09,515 basehttp 22212 3124 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 16:12:42,082 log 22212 3124 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:12:42,085 basehttp 22212 3124 "POST /chat_api/ HTTP/1.1" 408 221
+WARNING 2026-01-01 16:13:12,226 log 22212 1572 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:13:12,257 basehttp 22212 1572 "POST /chat_api/ HTTP/1.1" 408 221
+INFO 2026-01-01 16:19:08,752 autoreload 22212 2644 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-01 16:19:11,108 autoreload 21332 18924 Watching for file changes with StatReloader
+INFO 2026-01-01 16:19:17,306 basehttp 21332 20788 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 16:19:17,656 basehttp 21332 20788 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 16:19:18,042 basehttp 21332 20788 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 16:19:20,725 basehttp 21332 8084 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 16:19:20,919 basehttp 21332 8084 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 16:32:08,536 basehttp 21332 14236 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 16:32:08,653 basehttp 21332 14236 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 16:32:08,904 basehttp 21332 14236 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 16:32:11,253 basehttp 21332 5144 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 16:32:11,305 basehttp 21332 5144 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 16:32:30,970 log 21332 5144 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:32:30,977 basehttp 21332 5144 "POST /chat_api/ HTTP/1.1" 408 215
+INFO 2026-01-01 16:32:38,166 basehttp 21332 11808 "POST /chat_api/ HTTP/1.1" 200 118
+WARNING 2026-01-01 16:33:22,249 log 21332 11808 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:33:22,252 basehttp 21332 11808 "POST /chat_api/ HTTP/1.1" 408 215
+WARNING 2026-01-01 16:33:39,342 log 21332 15076 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:33:39,344 basehttp 21332 15076 "POST /chat_api/ HTTP/1.1" 408 215
+INFO 2026-01-01 16:33:56,316 autoreload 21332 18924 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-01 16:33:58,836 autoreload 16836 9860 Watching for file changes with StatReloader
+INFO 2026-01-01 16:34:28,815 autoreload 16836 9860 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-01 16:34:31,070 autoreload 3372 17288 Watching for file changes with StatReloader
+INFO 2026-01-01 16:34:39,782 autoreload 884 2400 Watching for file changes with StatReloader
+INFO 2026-01-01 16:34:58,953 basehttp 884 17724 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 16:34:59,084 basehttp 884 17724 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 16:34:59,282 basehttp 884 17724 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 16:35:02,417 basehttp 884 12436 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 16:35:02,462 basehttp 884 12436 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 16:35:30,065 basehttp 884 12436 "POST /chat_api/ HTTP/1.1" 200 146
+WARNING 2026-01-01 16:37:21,787 log 884 12436 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:37:21,789 basehttp 884 12436 "POST /chat_api/ HTTP/1.1" 408 172
+WARNING 2026-01-01 16:37:51,850 log 884 18660 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:37:51,851 basehttp 884 18660 "POST /chat_api/ HTTP/1.1" 408 172
+INFO 2026-01-01 16:43:09,964 autoreload 15340 2280 Watching for file changes with StatReloader
+INFO 2026-01-01 16:43:16,575 basehttp 15340 19760 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 16:43:16,680 basehttp 15340 19760 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 16:43:16,901 basehttp 15340 19760 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 16:43:19,577 basehttp 15340 3548 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 16:43:19,617 basehttp 15340 3548 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 16:43:39,145 log 15340 3548 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:43:39,147 basehttp 15340 3548 "POST /chat_api/ HTTP/1.1" 408 215
+INFO 2026-01-01 16:43:45,956 basehttp 15340 1292 "POST /chat_api/ HTTP/1.1" 200 116
+WARNING 2026-01-01 16:44:11,060 log 15340 1292 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:44:11,093 basehttp 15340 1292 "POST /chat_api/ HTTP/1.1" 408 215
+WARNING 2026-01-01 16:44:28,215 log 15340 11912 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:44:28,219 basehttp 15340 11912 "POST /chat_api/ HTTP/1.1" 408 215
+INFO 2026-01-01 16:59:09,098 autoreload 23108 18344 Watching for file changes with StatReloader
+INFO 2026-01-01 16:59:16,046 basehttp 23108 22468 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 16:59:16,173 basehttp 23108 22468 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 16:59:16,437 basehttp 23108 22468 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 16:59:19,083 basehttp 23108 8272 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 16:59:19,126 basehttp 23108 8272 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 16:59:33,657 log 23108 8272 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:59:33,658 basehttp 23108 8272 "POST /chat_api/ HTTP/1.1" 408 155
+WARNING 2026-01-01 16:59:45,720 log 23108 12412 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:59:45,722 basehttp 23108 12412 "POST /chat_api/ HTTP/1.1" 408 155
+WARNING 2026-01-01 16:59:57,801 log 23108 18512 Request Timeout: /chat_api/
+WARNING 2026-01-01 16:59:57,803 basehttp 23108 18512 "POST /chat_api/ HTTP/1.1" 408 155
+INFO 2026-01-01 17:09:59,815 autoreload 18460 23348 Watching for file changes with StatReloader
+INFO 2026-01-01 17:10:05,165 basehttp 18460 3120 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 17:10:05,249 basehttp 18460 3120 "GET /login/ HTTP/1.1" 200 15559
+INFO 2026-01-01 17:10:05,500 basehttp 18460 14132 "GET / HTTP/1.1" 302 0
+WARNING 2026-01-01 17:10:05,500 basehttp 18460 3120 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 17:10:05,638 basehttp 18460 14132 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 17:10:05,864 basehttp 18460 14132 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 17:10:14,819 basehttp 18460 7252 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 17:10:14,862 basehttp 18460 7252 "GET /chat/ HTTP/1.1" 200 37107
+WARNING 2026-01-01 17:10:29,536 log 18460 7252 Request Timeout: /chat_api/
+WARNING 2026-01-01 17:10:29,537 basehttp 18460 7252 "POST /chat_api/ HTTP/1.1" 408 163
+WARNING 2026-01-01 17:10:41,607 log 18460 10816 Request Timeout: /chat_api/
+WARNING 2026-01-01 17:10:41,609 basehttp 18460 10816 "POST /chat_api/ HTTP/1.1" 408 163
+WARNING 2026-01-01 17:10:53,658 log 18460 18640 Request Timeout: /chat_api/
+WARNING 2026-01-01 17:10:53,661 basehttp 18460 18640 "POST /chat_api/ HTTP/1.1" 408 163
+INFO 2026-01-01 17:16:24,520 autoreload 22668 19652 Watching for file changes with StatReloader
+INFO 2026-01-01 17:17:30,355 basehttp 22668 9148 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 17:17:30,449 basehttp 22668 9148 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 17:17:30,616 basehttp 22668 9148 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 17:17:33,220 basehttp 22668 10696 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 17:17:33,275 basehttp 22668 10696 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 17:17:37,940 basehttp 22668 12320 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 17:17:38,141 basehttp 22668 12320 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 17:17:38,348 basehttp 22668 12320 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-01 17:17:38,804 log 22668 12828 Not Found: /favicon.ico
+WARNING 2026-01-01 17:17:38,806 basehttp 22668 12828 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-01 17:17:41,678 basehttp 22668 12828 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 17:17:41,735 basehttp 22668 12828 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 17:17:50,749 basehttp 22668 15676 "POST /chat_api/ HTTP/1.1" 200 68
+INFO 2026-01-01 17:20:27,114 basehttp 22668 15676 "POST /chat_api/ HTTP/1.1" 200 793
+INFO 2026-01-01 17:20:45,036 basehttp 22668 15676 "POST /chat_api/ HTTP/1.1" 200 245
+INFO 2026-01-01 17:29:34,937 autoreload 22668 19652 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-01 17:29:37,231 autoreload 22740 20000 Watching for file changes with StatReloader
+INFO 2026-01-01 17:29:40,572 basehttp 22740 15364 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 17:29:40,661 basehttp 22740 15364 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 17:29:40,858 basehttp 22740 15364 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-01 17:29:43,162 basehttp 22740 9348 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 17:29:43,207 basehttp 22740 9348 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 17:29:53,859 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-01 17:30:01,122 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-01 17:30:10,966 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 221
+INFO 2026-01-01 17:30:37,795 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 408
+INFO 2026-01-01 17:31:37,961 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 424
+INFO 2026-01-01 17:32:03,739 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 145
+INFO 2026-01-01 17:32:18,213 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 84
+INFO 2026-01-01 17:33:16,751 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 190
+INFO 2026-01-01 17:33:28,900 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 190
+INFO 2026-01-01 17:33:46,672 basehttp 22740 9348 "POST /chat_api/ HTTP/1.1" 200 190
+INFO 2026-01-01 17:37:45,606 autoreload 16680 5444 Watching for file changes with StatReloader
+INFO 2026-01-01 17:37:53,131 basehttp 16680 18596 "GET / HTTP/1.1" 302 0
+INFO 2026-01-01 17:37:53,249 basehttp 16680 18596 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-01 17:37:53,329 basehttp 16680 18596 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-01 17:37:53,596 log 16680 20584 Not Found: /favicon.ico
+WARNING 2026-01-01 17:37:53,599 basehttp 16680 20584 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-01 17:37:57,426 basehttp 16680 20584 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-01 17:37:57,469 basehttp 16680 20584 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-01 17:38:15,422 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 113
+INFO 2026-01-01 17:38:46,060 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 190
+INFO 2026-01-01 17:39:04,970 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 613
+INFO 2026-01-01 17:41:28,896 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 308
+INFO 2026-01-01 17:42:30,662 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 190
+INFO 2026-01-01 17:43:15,316 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 88
+INFO 2026-01-01 17:43:59,656 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 539
+INFO 2026-01-01 17:44:26,479 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 315
+INFO 2026-01-01 17:47:41,639 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 439
+INFO 2026-01-01 17:48:21,559 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 274
+INFO 2026-01-01 17:48:56,175 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 293
+INFO 2026-01-01 17:49:17,233 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 228
+INFO 2026-01-01 17:50:17,728 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 690
+INFO 2026-01-01 17:50:57,347 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 411
+INFO 2026-01-01 17:51:04,951 basehttp 16680 20584 "POST /chat_api/ HTTP/1.1" 200 432
+INFO 2026-01-02 19:58:41,121 autoreload 14880 13604 Watching for file changes with StatReloader
+INFO 2026-01-02 19:58:59,105 basehttp 14880 14276 "GET / HTTP/1.1" 302 0
+INFO 2026-01-02 19:58:59,516 basehttp 14880 14276 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-02 19:59:00,076 basehttp 14880 14276 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-02 19:59:00,168 log 14880 3656 Not Found: /favicon.ico
+WARNING 2026-01-02 19:59:00,197 basehttp 14880 3656 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-02 20:02:31,986 basehttp 14880 15452 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-02 20:02:32,081 basehttp 14880 15452 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-02 20:02:43,912 basehttp 14880 15452 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-02 20:02:54,416 basehttp 14880 15452 "POST /chat_api/ HTTP/1.1" 200 190
+INFO 2026-01-02 20:04:38,236 autoreload 14880 13604 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-02 20:04:42,121 autoreload 18404 1212 Watching for file changes with StatReloader
+ERROR 2026-01-02 20:04:49,509 log 18404 19676 Internal Server Error: /chat_api/
+ERROR 2026-01-02 20:04:49,519 basehttp 18404 19676 "POST /chat_api/ HTTP/1.1" 500 63
+ERROR 2026-01-02 20:05:00,459 log 18404 19676 Internal Server Error: /chat_api/
+ERROR 2026-01-02 20:05:00,465 basehttp 18404 19676 "POST /chat_api/ HTTP/1.1" 500 63
+INFO 2026-01-02 20:05:14,247 autoreload 19860 22084 Watching for file changes with StatReloader
+INFO 2026-01-02 20:05:18,079 basehttp 19860 18008 "GET / HTTP/1.1" 302 0
+INFO 2026-01-02 20:05:18,199 basehttp 19860 18008 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-02 20:05:18,425 basehttp 19860 18008 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-02 20:05:21,290 basehttp 19860 19700 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-02 20:05:21,323 basehttp 19860 19700 "GET /chat/ HTTP/1.1" 200 37107
+ERROR 2026-01-02 20:05:23,155 log 19860 19700 Internal Server Error: /chat_api/
+ERROR 2026-01-02 20:05:23,160 basehttp 19860 19700 "POST /chat_api/ HTTP/1.1" 500 63
+INFO 2026-01-02 20:06:31,874 autoreload 19860 22084 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-02 20:06:34,627 autoreload 18996 20944 Watching for file changes with StatReloader
+INFO 2026-01-02 20:06:38,822 basehttp 18996 23288 "GET / HTTP/1.1" 302 0
+INFO 2026-01-02 20:06:38,964 basehttp 18996 23288 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-02 20:06:39,204 basehttp 18996 23288 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-02 20:06:41,972 basehttp 18996 20472 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-02 20:06:41,999 basehttp 18996 20472 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-02 20:06:46,890 basehttp 18996 20472 "POST /chat_api/ HTTP/1.1" 200 88
+INFO 2026-01-02 20:06:59,238 basehttp 18996 20472 "POST /chat_api/ HTTP/1.1" 200 120
+INFO 2026-01-02 20:07:24,963 basehttp 18996 20472 "POST /chat_api/ HTTP/1.1" 200 372
+INFO 2026-01-02 20:08:56,234 basehttp 18996 20472 "POST /chat_api/ HTTP/1.1" 200 109
+INFO 2026-01-03 19:02:31,648 autoreload 22840 13212 Watching for file changes with StatReloader
+INFO 2026-01-03 19:02:35,838 basehttp 22840 19684 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 19:02:36,052 basehttp 22840 19684 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-03 19:02:36,262 basehttp 22840 19684 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-03 19:02:36,487 log 22840 10644 Not Found: /favicon.ico
+WARNING 2026-01-03 19:02:36,493 basehttp 22840 10644 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-03 19:02:39,626 basehttp 22840 10644 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-03 19:02:39,654 basehttp 22840 10644 "GET /chat/ HTTP/1.1" 200 37107
+INFO 2026-01-03 19:02:51,725 basehttp 22840 10644 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-03 19:03:10,102 basehttp 22840 10644 "POST /chat_api/ HTTP/1.1" 200 109
+INFO 2026-01-03 19:03:57,905 basehttp 22840 10644 "POST /chat_api/ HTTP/1.1" 200 198
+INFO 2026-01-03 19:04:10,688 basehttp 22840 10644 "POST /chat_api/ HTTP/1.1" 200 916
+INFO 2026-01-03 19:10:35,809 basehttp 22840 13012 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 19:10:35,885 basehttp 22840 13012 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-03 19:10:36,178 basehttp 22840 13012 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-03 19:10:38,425 basehttp 22840 2392 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-03 19:10:38,540 basehttp 22840 2392 "GET /chat/ HTTP/1.1" 200 46691
+INFO 2026-01-03 19:10:59,039 basehttp 22840 2392 "POST /chat_api/ HTTP/1.1" 200 137
+INFO 2026-01-03 19:17:55,346 autoreload 22508 1828 Watching for file changes with StatReloader
+INFO 2026-01-03 19:17:59,303 basehttp 22508 4016 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 19:17:59,361 basehttp 22508 4016 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-03 19:17:59,446 basehttp 22508 4016 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-03 19:17:59,678 log 22508 11400 Not Found: /favicon.ico
+WARNING 2026-01-03 19:17:59,678 basehttp 22508 11400 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-03 19:18:01,792 basehttp 22508 11400 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-03 19:18:01,902 basehttp 22508 11400 "GET /chat/ HTTP/1.1" 200 32202
+INFO 2026-01-03 19:18:15,166 basehttp 22508 11400 "POST /chat_api/ HTTP/1.1" 200 189
+INFO 2026-01-03 19:40:26,319 autoreload 20900 9220 Watching for file changes with StatReloader
+INFO 2026-01-03 19:40:39,469 basehttp 20900 18472 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 19:40:39,604 basehttp 20900 18472 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-03 19:40:39,778 basehttp 20900 18472 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-03 19:40:40,128 log 20900 11392 Not Found: /favicon.ico
+WARNING 2026-01-03 19:40:40,132 basehttp 20900 11392 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-03 19:40:42,918 basehttp 20900 11392 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-03 19:40:42,962 basehttp 20900 11392 "GET /chat/ HTTP/1.1" 200 32202
+INFO 2026-01-03 19:40:53,895 basehttp 20900 11392 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-03 19:42:50,925 basehttp 20900 11392 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 19:42:51,042 basehttp 20900 11392 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-03 19:42:51,323 basehttp 20900 11392 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-03 19:43:40,288 basehttp 20900 13728 "GET /signup/ HTTP/1.1" 200 12944
+WARNING 2026-01-03 19:43:40,340 basehttp 20900 13728 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-03 19:43:58,104 basehttp 20900 20408 "POST /signup/ HTTP/1.1" 200 13096
+WARNING 2026-01-03 19:43:58,170 basehttp 20900 20408 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-03 19:57:03,976 basehttp 20900 7288 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 19:57:04,369 basehttp 20900 7288 "GET /login/ HTTP/1.1" 200 20667
+INFO 2026-01-03 19:57:35,188 basehttp 20900 7288 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 19:57:35,529 basehttp 20900 7288 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-03 19:57:35,652 basehttp 20900 7288 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-03 19:58:04,435 basehttp 20900 18776 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 19:58:04,574 basehttp 20900 18776 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-03 19:58:04,721 basehttp 20900 18776 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-03 19:58:08,251 basehttp 20900 17484 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-03 19:58:08,480 basehttp 20900 17484 "GET /chat/ HTTP/1.1" 200 60917
+INFO 2026-01-03 19:58:16,507 basehttp 20900 17484 "GET /chat/ HTTP/1.1" 200 60917
+INFO 2026-01-03 20:13:09,389 basehttp 20900 18532 "GET / HTTP/1.1" 302 0
+INFO 2026-01-03 20:13:09,534 basehttp 20900 18532 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-03 20:13:09,830 basehttp 20900 18532 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-03 20:13:11,913 basehttp 20900 19772 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-03 20:13:12,169 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 59102
+INFO 2026-01-03 20:14:59,013 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 59011
+INFO 2026-01-03 20:15:37,626 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58451
+INFO 2026-01-03 20:15:44,918 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 59011
+INFO 2026-01-03 20:15:45,879 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 59011
+INFO 2026-01-03 20:16:01,477 basehttp 20900 19772 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-03 20:16:13,704 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58278
+INFO 2026-01-03 20:17:10,187 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58891
+INFO 2026-01-03 20:17:33,857 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58934
+INFO 2026-01-03 20:17:49,029 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58865
+INFO 2026-01-03 20:18:06,173 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58785
+INFO 2026-01-03 20:20:04,459 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58837
+INFO 2026-01-03 20:20:52,513 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58760
+INFO 2026-01-03 20:21:06,944 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58760
+INFO 2026-01-03 20:21:57,433 basehttp 20900 19772 "GET /chat/ HTTP/1.1" 200 58750
+INFO 2026-01-04 10:13:53,660 basehttp 20900 8596 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 10:13:53,943 basehttp 20900 8596 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 10:13:54,058 basehttp 20900 8596 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 10:14:12,305 basehttp 20900 19032 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 10:14:12,347 basehttp 20900 19032 "GET /chat/ HTTP/1.1" 200 58750
+INFO 2026-01-04 11:30:55,670 basehttp 20900 18352 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 11:30:55,844 basehttp 20900 18352 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 11:30:55,923 basehttp 20900 18352 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 11:30:58,406 basehttp 20900 24360 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 11:30:58,537 basehttp 20900 24360 "GET /chat/ HTTP/1.1" 200 50120
+INFO 2026-01-04 11:31:20,216 autoreload 14780 16168 Watching for file changes with StatReloader
+INFO 2026-01-04 11:31:27,021 basehttp 14780 4416 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 11:31:27,090 basehttp 14780 4416 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 11:31:27,199 basehttp 14780 4416 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 11:31:29,645 basehttp 14780 12672 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 11:31:29,664 basehttp 14780 12672 "GET /chat/ HTTP/1.1" 200 50120
+INFO 2026-01-04 11:31:53,513 basehttp 14780 12672 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-04 11:32:14,265 basehttp 14780 2116 "POST /chat_api/ HTTP/1.1" 200 111
+INFO 2026-01-04 11:32:33,058 basehttp 14780 2116 "POST /chat_api/ HTTP/1.1" 200 272
+INFO 2026-01-04 11:32:50,831 basehttp 14780 2116 "POST /chat_api/ HTTP/1.1" 200 231
+INFO 2026-01-04 11:33:28,481 basehttp 14780 2116 "POST /chat_api/ HTTP/1.1" 200 624
+INFO 2026-01-04 11:34:09,733 basehttp 14780 2116 "POST /chat_api/ HTTP/1.1" 200 116
+WARNING 2026-01-04 11:40:06,275 log 14780 13580 Request Timeout: /chat_api/
+WARNING 2026-01-04 11:40:06,278 basehttp 14780 13580 "POST /chat_api/ HTTP/1.1" 408 108
+INFO 2026-01-04 11:40:33,923 autoreload 24272 21800 Watching for file changes with StatReloader
+INFO 2026-01-04 11:40:38,861 basehttp 24272 16876 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 11:40:38,979 basehttp 24272 16876 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 11:40:39,164 basehttp 24272 16876 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 11:40:42,129 basehttp 24272 23372 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 11:40:42,172 basehttp 24272 23372 "GET /chat/ HTTP/1.1" 200 50120
+INFO 2026-01-04 11:41:02,532 basehttp 24272 23372 "POST /chat_api/ HTTP/1.1" 200 716
+INFO 2026-01-04 11:41:55,615 basehttp 24272 23372 "POST /chat_api/ HTTP/1.1" 200 294
+WARNING 2026-01-04 11:42:26,023 log 24272 23372 Request Timeout: /chat_api/
+WARNING 2026-01-04 11:42:26,031 basehttp 24272 23372 "POST /chat_api/ HTTP/1.1" 408 108
+INFO 2026-01-04 11:42:33,442 basehttp 24272 11360 "POST /chat_api/ HTTP/1.1" 200 552
+INFO 2026-01-04 11:48:41,517 autoreload 24272 21800 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-04 11:48:43,821 autoreload 1200 10636 Watching for file changes with StatReloader
+INFO 2026-01-04 11:48:47,733 basehttp 1200 10028 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 11:48:47,927 basehttp 1200 10028 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 11:48:48,189 basehttp 1200 10028 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 11:48:50,329 basehttp 1200 15772 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 11:48:50,380 basehttp 1200 15772 "GET /chat/ HTTP/1.1" 200 50120
+INFO 2026-01-04 11:49:01,275 basehttp 1200 15772 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-04 11:49:09,324 basehttp 1200 15772 "POST /chat_api/ HTTP/1.1" 200 168
+INFO 2026-01-04 11:49:29,323 basehttp 1200 15772 "POST /chat_api/ HTTP/1.1" 200 419
+INFO 2026-01-04 11:49:50,157 basehttp 1200 15772 "POST /chat_api/ HTTP/1.1" 200 302
+INFO 2026-01-04 11:50:13,805 autoreload 1200 10636 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-04 11:50:17,013 autoreload 15508 24536 Watching for file changes with StatReloader
+INFO 2026-01-04 11:51:17,011 autoreload 15508 24536 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-04 11:51:20,389 autoreload 4024 9428 Watching for file changes with StatReloader
+INFO 2026-01-04 11:51:32,301 basehttp 4024 8740 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 11:51:32,466 basehttp 4024 8740 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 11:51:32,772 basehttp 4024 8740 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 11:51:44,219 basehttp 4024 7276 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 11:51:44,310 basehttp 4024 7276 "GET /chat/ HTTP/1.1" 200 50120
+WARNING 2026-01-04 11:52:23,487 log 4024 7276 Request Timeout: /chat_api/
+WARNING 2026-01-04 11:52:23,489 basehttp 4024 7276 "POST /chat_api/ HTTP/1.1" 408 129
+INFO 2026-01-04 11:53:00,426 autoreload 6376 7944 Watching for file changes with StatReloader
+INFO 2026-01-04 11:54:25,761 basehttp 6376 21092 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 11:54:25,962 basehttp 6376 21092 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 11:54:26,179 basehttp 6376 21092 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 11:54:29,539 basehttp 6376 20852 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 11:54:29,587 basehttp 6376 20852 "GET /chat/ HTTP/1.1" 200 50120
+INFO 2026-01-04 11:54:46,064 basehttp 6376 20852 "POST /chat_api/ HTTP/1.1" 200 116
+WARNING 2026-01-04 11:55:27,301 log 6376 20852 Request Timeout: /chat_api/
+WARNING 2026-01-04 11:55:27,532 basehttp 6376 20852 "POST /chat_api/ HTTP/1.1" 408 129
+WARNING 2026-01-04 11:55:59,654 log 6376 3544 Request Timeout: /chat_api/
+WARNING 2026-01-04 11:55:59,658 basehttp 6376 3544 "POST /chat_api/ HTTP/1.1" 408 129
+WARNING 2026-01-04 11:56:32,306 log 6376 20412 Request Timeout: /chat_api/
+WARNING 2026-01-04 11:56:32,380 basehttp 6376 20412 "POST /chat_api/ HTTP/1.1" 408 129
+INFO 2026-01-04 12:16:46,292 autoreload 6376 7944 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-04 12:16:48,801 autoreload 5360 12400 Watching for file changes with StatReloader
+INFO 2026-01-04 12:17:03,863 autoreload 5048 23576 Watching for file changes with StatReloader
+INFO 2026-01-04 12:17:17,102 basehttp 5048 2756 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 12:17:17,268 basehttp 5048 2756 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 12:17:17,479 basehttp 5048 2756 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 12:17:20,261 basehttp 5048 19540 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 12:17:20,314 basehttp 5048 19540 "GET /chat/ HTTP/1.1" 200 50120
+WARNING 2026-01-04 12:18:00,761 log 5048 19540 Request Timeout: /chat_api/
+WARNING 2026-01-04 12:18:00,763 basehttp 5048 19540 "POST /chat_api/ HTTP/1.1" 408 129
+INFO 2026-01-04 12:18:10,569 autoreload 5048 23576 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-04 12:18:15,765 autoreload 16812 16544 Watching for file changes with StatReloader
+INFO 2026-01-04 12:19:39,749 basehttp 16812 23672 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 12:19:39,988 basehttp 16812 23672 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 12:19:40,137 basehttp 16812 23672 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-04 12:19:40,657 log 16812 23008 Not Found: /favicon.ico
+WARNING 2026-01-04 12:19:40,664 basehttp 16812 23008 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-04 12:19:43,801 basehttp 16812 23008 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 12:19:43,950 basehttp 16812 23008 "GET /chat/ HTTP/1.1" 200 50120
+INFO 2026-01-04 12:20:01,426 basehttp 16812 23008 "POST /chat_api/ HTTP/1.1" 200 96
+INFO 2026-01-04 12:20:11,438 basehttp 16812 23008 "POST /chat_api/ HTTP/1.1" 200 238
+INFO 2026-01-04 12:20:19,333 basehttp 16812 23008 "POST /chat_api/ HTTP/1.1" 200 88
+INFO 2026-01-04 12:20:36,872 basehttp 16812 23008 "POST /chat_api/ HTTP/1.1" 200 112
+INFO 2026-01-04 12:20:45,479 basehttp 16812 23008 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-04 12:20:55,701 basehttp 16812 23008 "POST /chat_api/ HTTP/1.1" 200 429
+INFO 2026-01-04 12:21:07,787 basehttp 16812 23008 "POST /chat_api/ HTTP/1.1" 200 292
+INFO 2026-01-04 12:21:30,486 basehttp 16812 23008 "POST /chat_api/ HTTP/1.1" 200 435
+INFO 2026-01-04 12:29:50,062 autoreload 9372 22512 Watching for file changes with StatReloader
+INFO 2026-01-04 12:29:55,398 basehttp 9372 4536 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 12:29:55,633 basehttp 9372 4536 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 12:29:55,720 basehttp 9372 4536 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-04 12:29:56,402 log 9372 13676 Not Found: /favicon.ico
+WARNING 2026-01-04 12:29:56,440 basehttp 9372 13676 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-04 12:30:01,757 basehttp 9372 13676 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 12:30:01,825 basehttp 9372 13676 "GET /chat/ HTTP/1.1" 200 50120
+INFO 2026-01-04 12:30:15,411 basehttp 9372 13676 "POST /chat_api/ HTTP/1.1" 200 217
+INFO 2026-01-04 12:49:51,051 autoreload 22788 18976 Watching for file changes with StatReloader
+INFO 2026-01-04 12:49:55,026 basehttp 22788 24288 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 12:49:55,125 basehttp 22788 24288 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 12:49:55,557 basehttp 22788 24288 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 12:49:58,261 basehttp 22788 15856 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 12:49:58,461 basehttp 22788 15856 "GET /chat/ HTTP/1.1" 200 59090
+INFO 2026-01-04 12:50:16,989 basehttp 22788 15856 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-04 12:51:43,618 basehttp 22788 15856 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 12:51:43,726 basehttp 22788 15856 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 12:51:44,080 basehttp 22788 15856 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 12:51:51,850 basehttp 22788 8024 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-04 13:00:58,347 autoreload 23676 21544 Watching for file changes with StatReloader
+INFO 2026-01-04 13:01:01,332 basehttp 23676 7384 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 13:01:01,432 basehttp 23676 7384 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 13:01:01,646 basehttp 23676 7384 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 13:01:03,704 basehttp 23676 3284 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 13:01:03,912 basehttp 23676 3284 "GET /chat/ HTTP/1.1" 200 58033
+INFO 2026-01-04 13:15:21,180 autoreload 23260 14788 Watching for file changes with StatReloader
+INFO 2026-01-04 13:15:26,256 basehttp 23260 21280 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 13:15:26,467 basehttp 23260 21280 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 13:15:26,613 basehttp 23260 21280 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-04 13:15:26,969 log 23260 14992 Not Found: /favicon.ico
+WARNING 2026-01-04 13:15:26,970 basehttp 23260 14992 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-04 13:15:29,258 basehttp 23260 14992 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 13:15:29,428 basehttp 23260 14992 "GET /chat/ HTTP/1.1" 200 56152
+INFO 2026-01-04 13:16:10,210 basehttp 23260 14992 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 13:16:10,301 basehttp 23260 14992 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 13:16:10,499 basehttp 23260 14992 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 13:16:13,152 basehttp 23260 2420 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 13:16:13,188 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56152
+INFO 2026-01-04 13:18:34,311 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56095
+INFO 2026-01-04 13:18:46,650 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56152
+INFO 2026-01-04 13:18:53,102 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56095
+INFO 2026-01-04 13:19:01,486 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56066
+INFO 2026-01-04 13:19:08,670 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56095
+INFO 2026-01-04 13:19:16,771 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56057
+INFO 2026-01-04 13:19:23,324 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56095
+INFO 2026-01-04 13:19:38,154 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56053
+INFO 2026-01-04 13:19:57,288 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56053
+INFO 2026-01-04 13:20:12,834 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 56013
+INFO 2026-01-04 13:20:21,725 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 55964
+INFO 2026-01-04 13:20:33,274 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 55917
+INFO 2026-01-04 13:20:44,213 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 55921
+INFO 2026-01-04 13:21:01,568 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 55886
+INFO 2026-01-04 13:21:14,548 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 55873
+INFO 2026-01-04 13:21:21,982 basehttp 23260 2420 "GET /chat/ HTTP/1.1" 200 55838
+INFO 2026-01-04 13:27:20,487 basehttp 23260 4312 "GET /chat/ HTTP/1.1" 200 55820
+INFO 2026-01-04 13:29:20,419 basehttp 23260 4312 "GET /chat/ HTTP/1.1" 200 55818
+INFO 2026-01-04 13:50:53,404 autoreload 22464 16512 Watching for file changes with StatReloader
+INFO 2026-01-04 13:52:47,386 basehttp 22464 10728 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 13:52:47,518 basehttp 22464 10728 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 13:52:47,713 basehttp 22464 10728 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 13:52:50,073 basehttp 22464 15044 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 13:52:50,252 basehttp 22464 15044 "GET /chat/ HTTP/1.1" 200 56195
+INFO 2026-01-04 13:53:16,321 basehttp 22464 15044 "GET /chat/ HTTP/1.1" 200 55818
+INFO 2026-01-04 14:23:45,102 autoreload 23588 24388 Watching for file changes with StatReloader
+INFO 2026-01-04 14:23:54,592 basehttp 23588 13844 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 14:23:54,653 basehttp 23588 13844 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 14:23:54,800 basehttp 23588 13844 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 14:28:42,498 basehttp 23588 16928 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 14:28:42,548 basehttp 23588 16928 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 14:28:42,701 basehttp 23588 16928 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 14:28:45,245 basehttp 23588 16568 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 14:28:45,347 basehttp 23588 16568 "GET /chat/ HTTP/1.1" 200 57968
+INFO 2026-01-04 14:43:28,129 autoreload 10548 11152 Watching for file changes with StatReloader
+INFO 2026-01-04 14:43:33,708 basehttp 10548 604 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 14:43:33,773 basehttp 10548 604 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 14:43:33,856 basehttp 10548 604 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 14:43:35,754 basehttp 10548 19076 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 14:43:35,858 basehttp 10548 19076 "GET /chat/ HTTP/1.1" 200 40246
+INFO 2026-01-04 14:49:42,159 autoreload 24268 18108 Watching for file changes with StatReloader
+INFO 2026-01-04 14:50:45,126 basehttp 24268 13676 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 14:50:45,278 basehttp 24268 13676 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 14:50:45,455 basehttp 24268 13676 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 14:50:48,543 basehttp 24268 11148 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 14:50:48,744 basehttp 24268 11148 "GET /chat/ HTTP/1.1" 200 75967
+INFO 2026-01-04 14:52:01,803 basehttp 24268 11148 "GET /chat/ HTTP/1.1" 200 75967
+INFO 2026-01-04 15:02:48,129 autoreload 20116 21512 Watching for file changes with StatReloader
+INFO 2026-01-04 15:02:58,336 basehttp 20116 24080 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 15:02:58,495 basehttp 20116 24080 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 15:02:58,686 basehttp 20116 24080 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 15:03:01,185 basehttp 20116 16584 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 15:03:01,692 basehttp 20116 16584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:03:10,116 basehttp 20116 16584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:03:47,574 basehttp 20116 16584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:04:00,019 basehttp 20116 16584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:04:19,847 basehttp 20116 16584 "POST /chat_api/ HTTP/1.1" 200 200
+INFO 2026-01-04 15:04:46,652 basehttp 20116 16584 "POST /chat_api/ HTTP/1.1" 200 136
+INFO 2026-01-04 15:05:14,529 basehttp 20116 16584 "POST /chat_api/ HTTP/1.1" 200 482
+INFO 2026-01-04 15:05:25,369 basehttp 20116 16584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:07:58,620 basehttp 20116 16584 "POST /chat_api/ HTTP/1.1" 200 317
+INFO 2026-01-04 15:08:28,703 basehttp 20116 16584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:08:34,693 basehttp 20116 16584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:08:53,743 basehttp 20116 16584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:13:06,032 autoreload 5292 4528 Watching for file changes with StatReloader
+INFO 2026-01-04 15:13:10,210 basehttp 5292 9480 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 15:13:10,336 basehttp 5292 9480 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 15:13:10,549 basehttp 5292 9480 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 15:13:23,265 basehttp 5292 7728 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 15:13:23,323 basehttp 5292 7728 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 15:13:23,544 basehttp 5292 7728 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 15:15:06,779 basehttp 5292 20300 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 15:15:06,804 basehttp 5292 20300 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 15:15:07,026 basehttp 5292 20300 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 15:15:48,943 basehttp 5292 4272 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 15:15:49,150 basehttp 5292 4272 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 15:15:49,501 basehttp 5292 4272 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 15:16:35,485 autoreload 17920 4568 Watching for file changes with StatReloader
+INFO 2026-01-04 15:16:39,737 basehttp 17920 2464 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 15:16:39,886 basehttp 17920 2464 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 15:16:40,031 basehttp 17920 2464 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-04 15:17:27,826 log 17920 8224 Not Found: /favicon.ico
+WARNING 2026-01-04 15:17:27,829 basehttp 17920 8224 "GET /favicon.ico HTTP/1.1" 404 4064
+WARNING 2026-01-04 15:17:43,095 log 17920 17096 Not Found: /favicon.ico
+WARNING 2026-01-04 15:17:43,099 basehttp 17920 17096 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-04 15:17:45,775 basehttp 17920 17096 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 15:17:46,050 basehttp 17920 17096 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:20:23,413 basehttp 17920 17096 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 15:20:23,518 basehttp 17920 17096 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 15:20:23,699 basehttp 17920 17096 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-04 15:20:27,444 basehttp 17920 8656 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 15:20:27,494 basehttp 17920 8656 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 15:20:57,184 basehttp 17920 8656 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-04 15:21:07,971 basehttp 17920 8656 "POST /chat_api/ HTTP/1.1" 200 189
+INFO 2026-01-04 15:21:32,090 basehttp 17920 8656 "POST /chat_api/ HTTP/1.1" 200 130
+INFO 2026-01-04 20:26:41,416 autoreload 13764 11728 Watching for file changes with StatReloader
+INFO 2026-01-04 20:26:55,032 basehttp 13764 17832 "GET / HTTP/1.1" 302 0
+INFO 2026-01-04 20:26:55,271 basehttp 13764 17832 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-04 20:26:55,466 basehttp 13764 17832 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-04 20:26:55,883 log 13764 1028 Not Found: /favicon.ico
+WARNING 2026-01-04 20:26:55,890 basehttp 13764 1028 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-04 20:26:58,208 basehttp 13764 1028 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-04 20:26:58,253 basehttp 13764 1028 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-04 20:27:13,414 basehttp 13764 1028 "POST /chat_api/ HTTP/1.1" 200 90
+WARNING 2026-01-04 20:27:31,636 log 13764 1028 Request Timeout: /chat_api/
+WARNING 2026-01-04 20:27:31,637 basehttp 13764 1028 "POST /chat_api/ HTTP/1.1" 408 108
+INFO 2026-01-04 20:27:40,370 basehttp 13764 1308 "POST /chat_api/ HTTP/1.1" 200 646
+INFO 2026-01-05 16:19:34,232 autoreload 15640 6616 Watching for file changes with StatReloader
+INFO 2026-01-05 16:19:39,533 basehttp 15640 5684 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 16:19:40,029 basehttp 15640 5684 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 16:19:40,339 basehttp 15640 5684 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 16:19:51,987 basehttp 15640 3232 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 16:19:52,399 basehttp 15640 3232 "GET /chat/ HTTP/1.1" 200 64983
+WARNING 2026-01-05 16:20:21,119 log 15640 3232 Not Found: /favicon.ico
+WARNING 2026-01-05 16:20:21,123 basehttp 15640 3232 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-05 16:21:32,928 basehttp 15640 3232 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-05 16:23:24,011 basehttp 15640 3232 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-05 16:23:37,247 basehttp 15640 3232 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-05 16:24:07,101 autoreload 12664 15288 Watching for file changes with StatReloader
+INFO 2026-01-05 16:24:13,369 basehttp 12664 2908 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 16:24:13,481 basehttp 12664 2908 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 16:24:13,730 basehttp 12664 2908 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 16:24:16,040 basehttp 12664 1584 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 16:24:16,271 basehttp 12664 1584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-05 16:24:36,113 basehttp 12664 1584 "POST /chat_api/ HTTP/1.1" 200 147
+INFO 2026-01-05 16:24:44,370 basehttp 12664 1584 "POST /chat_api/ HTTP/1.1" 200 547
+INFO 2026-01-05 16:25:42,401 basehttp 12664 1584 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-05 16:25:51,940 basehttp 12664 1584 "POST /chat_api/ HTTP/1.1" 200 88
+INFO 2026-01-05 16:26:04,334 basehttp 12664 1584 "POST /chat_api/ HTTP/1.1" 200 128
+INFO 2026-01-05 16:26:11,256 basehttp 12664 1584 "POST /chat_api/ HTTP/1.1" 200 88
+INFO 2026-01-05 16:26:21,523 basehttp 12664 1584 "POST /chat_api/ HTTP/1.1" 200 78
+INFO 2026-01-05 16:26:30,406 basehttp 12664 1584 "POST /chat_api/ HTTP/1.1" 200 88
+WARNING 2026-01-05 16:26:56,223 log 12664 1584 Request Timeout: /chat_api/
+WARNING 2026-01-05 16:26:56,264 basehttp 12664 1584 "POST /chat_api/ HTTP/1.1" 408 108
+INFO 2026-01-05 16:27:02,753 basehttp 12664 11936 "POST /chat_api/ HTTP/1.1" 200 336
+INFO 2026-01-05 16:27:11,639 basehttp 12664 11936 "POST /chat_api/ HTTP/1.1" 200 106
+INFO 2026-01-05 16:27:20,418 basehttp 12664 11936 "POST /chat_api/ HTTP/1.1" 200 95
+INFO 2026-01-05 16:27:33,690 basehttp 12664 11936 "POST /chat_api/ HTTP/1.1" 200 119
+INFO 2026-01-05 16:27:51,540 basehttp 12664 11936 "POST /chat_api/ HTTP/1.1" 200 273
+INFO 2026-01-05 16:33:38,404 basehttp 12664 16692 "POST /chat_api/ HTTP/1.1" 200 152
+INFO 2026-01-05 16:37:35,540 autoreload 12664 15288 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 16:37:38,304 autoreload 17664 3104 Watching for file changes with StatReloader
+INFO 2026-01-05 16:39:04,760 autoreload 17664 3104 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 16:39:06,930 autoreload 13928 11636 Watching for file changes with StatReloader
+INFO 2026-01-05 16:39:10,335 basehttp 13928 12912 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 16:39:10,648 basehttp 13928 12912 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 16:39:10,793 basehttp 13928 12912 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 16:39:13,053 basehttp 13928 12844 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 16:39:13,230 basehttp 13928 12844 "GET /chat/ HTTP/1.1" 200 64958
+INFO 2026-01-05 16:39:28,738 basehttp 13928 12844 "POST /chat_api/ HTTP/1.1" 200 176
+INFO 2026-01-05 16:39:37,049 basehttp 13928 12844 "POST /chat_api/ HTTP/1.1" 200 365
+INFO 2026-01-05 16:40:21,270 basehttp 13928 12844 "POST /chat_api/ HTTP/1.1" 200 241
+INFO 2026-01-05 16:40:50,037 basehttp 13928 12844 "POST /chat_api/ HTTP/1.1" 200 459
+INFO 2026-01-05 16:41:16,615 basehttp 13928 12844 "GET /chat/ HTTP/1.1" 200 64958
+INFO 2026-01-05 16:43:53,034 autoreload 13928 11636 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 16:43:55,960 autoreload 5136 7380 Watching for file changes with StatReloader
+INFO 2026-01-05 16:47:05,560 basehttp 5136 18164 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-05 16:47:31,514 autoreload 11796 8872 Watching for file changes with StatReloader
+INFO 2026-01-05 16:47:36,514 basehttp 11796 3988 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 16:47:36,614 basehttp 11796 3988 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 16:47:36,799 basehttp 11796 3988 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 16:47:39,519 basehttp 11796 17912 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 16:47:39,643 basehttp 11796 17912 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-05 16:48:09,950 basehttp 11796 17912 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-05 16:48:22,488 basehttp 11796 17912 "POST /chat_api/ HTTP/1.1" 200 247
+INFO 2026-01-05 16:59:21,219 basehttp 11796 4980 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-05 16:59:37,526 basehttp 11796 4980 "GET /chat/ HTTP/1.1" 200 64983
+INFO 2026-01-05 16:59:53,560 basehttp 11796 4980 "POST /chat_api/ HTTP/1.1" 200 90
+INFO 2026-01-05 17:04:04,696 autoreload 9788 13116 Watching for file changes with StatReloader
+INFO 2026-01-05 17:04:09,806 basehttp 9788 6360 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 17:04:09,937 basehttp 9788 6360 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 17:04:10,108 basehttp 9788 6360 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 17:04:12,526 basehttp 9788 14976 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 17:04:12,753 basehttp 9788 14976 "GET /chat/ HTTP/1.1" 200 87042
+INFO 2026-01-05 17:04:32,510 basehttp 9788 14976 "POST /chat_api/ HTTP/1.1" 200 88
+INFO 2026-01-05 17:06:42,144 basehttp 9788 14976 "POST /chat_api/ HTTP/1.1" 200 286
+INFO 2026-01-05 17:08:28,767 autoreload 9788 13116 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 17:08:31,482 autoreload 16140 10332 Watching for file changes with StatReloader
+INFO 2026-01-05 17:08:35,719 basehttp 16140 8176 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 17:08:35,908 basehttp 16140 8176 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 17:08:36,306 basehttp 16140 8176 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 17:08:39,350 basehttp 16140 15516 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 17:08:39,379 basehttp 16140 15516 "GET /chat/ HTTP/1.1" 200 87042
+INFO 2026-01-05 17:08:54,583 basehttp 16140 15516 "POST /chat_api/ HTTP/1.1" 200 133
+INFO 2026-01-05 17:09:19,705 basehttp 16140 15516 "POST /chat_api/ HTTP/1.1" 200 187
+INFO 2026-01-05 17:09:20,784 basehttp 16140 15516 "POST /chat_api/ HTTP/1.1" 200 208
+INFO 2026-01-05 17:09:26,117 basehttp 16140 15516 "POST /chat_api/ HTTP/1.1" 200 234
+INFO 2026-01-05 17:09:32,692 basehttp 16140 15516 "POST /chat_api/ HTTP/1.1" 200 216
+INFO 2026-01-05 17:09:55,320 basehttp 16140 15516 "POST /chat_api/ HTTP/1.1" 200 568
+INFO 2026-01-05 17:10:12,283 basehttp 16140 15516 "POST /chat_api/ HTTP/1.1" 200 264
+INFO 2026-01-05 17:10:26,794 basehttp 16140 15516 "POST /chat_api/ HTTP/1.1" 200 382
+INFO 2026-01-05 17:12:20,068 autoreload 16140 10332 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 17:12:22,485 autoreload 10260 8448 Watching for file changes with StatReloader
+INFO 2026-01-05 17:12:38,935 autoreload 10728 5188 Watching for file changes with StatReloader
+INFO 2026-01-05 17:12:43,850 basehttp 10728 4404 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 17:12:43,941 basehttp 10728 4404 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 17:12:44,123 basehttp 10728 4404 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 17:12:46,684 basehttp 10728 15820 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 17:12:46,737 basehttp 10728 15820 "GET /chat/ HTTP/1.1" 200 87042
+INFO 2026-01-05 17:13:01,518 basehttp 10728 15820 "POST /chat_api/ HTTP/1.1" 200 140
+INFO 2026-01-05 17:13:07,359 basehttp 10728 15820 "POST /chat_api/ HTTP/1.1" 200 111
+INFO 2026-01-05 17:13:13,735 basehttp 10728 15820 "POST /chat_api/ HTTP/1.1" 200 88
+INFO 2026-01-05 17:13:18,852 basehttp 10728 15820 "POST /chat_api/ HTTP/1.1" 200 209
+INFO 2026-01-05 17:19:09,485 autoreload 11796 8420 Watching for file changes with StatReloader
+INFO 2026-01-05 17:19:14,353 basehttp 11796 4672 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 17:19:14,532 basehttp 11796 4672 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 17:19:14,791 basehttp 11796 4672 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 17:19:17,218 basehttp 11796 11216 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 17:19:17,272 basehttp 11796 11216 "GET /chat/ HTTP/1.1" 200 87042
+ERROR 2026-01-05 17:19:35,634 log 11796 11216 Internal Server Error: /chat_api/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Program Files\Python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "C:\Program Files\Python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "C:\Program Files\Python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "C:\Program Files\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=8)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\django\views\decorators\http.py", line 64, in inner
+    return func(request, *args, **kwargs)
+  File "C:\chatbot\chat\neuro\views.py", line 127, in chat_api
+    response = requests.post(
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python310\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=8)
+ERROR 2026-01-05 17:19:35,668 basehttp 11796 11216 "POST /chat_api/ HTTP/1.1" 500 178283
+INFO 2026-01-05 21:50:48,633 autoreload 21200 20444 Watching for file changes with StatReloader
+INFO 2026-01-05 22:04:32,332 autoreload 5032 15324 Watching for file changes with StatReloader
+INFO 2026-01-05 22:04:39,631 basehttp 5032 18296 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 22:04:39,840 basehttp 5032 18296 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 22:04:40,095 basehttp 5032 18296 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+WARNING 2026-01-05 22:04:40,499 log 5032 21500 Not Found: /favicon.ico
+WARNING 2026-01-05 22:04:40,507 basehttp 5032 21500 "GET /favicon.ico HTTP/1.1" 404 4064
+INFO 2026-01-05 22:04:43,243 basehttp 5032 21500 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 22:04:43,309 basehttp 5032 21500 "GET /chat/ HTTP/1.1" 200 87042
+ERROR 2026-01-05 22:05:02,159 log 5032 15800 Internal Server Error: /chat_api/
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Program Files\Python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "C:\Program Files\Python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "C:\Program Files\Python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "C:\Program Files\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=8)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\django\views\decorators\http.py", line 64, in inner
+    return func(request, *args, **kwargs)
+  File "C:\chatbot\CHAT\neuro\views.py", line 127, in chat_api
+    response = requests.post(
+  File "C:\chatbot\.venv\lib\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=8)
+ERROR 2026-01-05 22:05:02,180 basehttp 5032 15800 "POST /chat_api/ HTTP/1.1" 500 177325
+INFO 2026-01-05 22:05:20,161 autoreload 5032 15324 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 22:05:23,534 autoreload 19616 15420 Watching for file changes with StatReloader
+ERROR 2026-01-05 22:05:34,997 log 19616 18408 Internal Server Error: /chat_api/
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Program Files\Python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "C:\Program Files\Python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "C:\Program Files\Python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "C:\Program Files\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=8)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\django\views\decorators\http.py", line 64, in inner
+    return func(request, *args, **kwargs)
+  File "C:\chatbot\CHAT\neuro\views.py", line 127, in chat_api
+    response = requests.post(
+  File "C:\chatbot\.venv\lib\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=8)
+ERROR 2026-01-05 22:05:35,035 basehttp 19616 18408 "POST /chat_api/ HTTP/1.1" 500 177804
+INFO 2026-01-05 22:28:15,440 autoreload 13516 16208 Watching for file changes with StatReloader
+INFO 2026-01-05 22:28:32,587 basehttp 13516 15828 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 22:28:32,858 basehttp 13516 15828 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 22:28:33,023 basehttp 13516 15828 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 22:28:35,858 basehttp 13516 2240 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 22:28:35,900 basehttp 13516 2240 "GET /chat/ HTTP/1.1" 200 87042
+ERROR 2026-01-05 22:28:52,532 log 13516 2240 Internal Server Error: /chat_api/
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Program Files\Python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "C:\Program Files\Python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "C:\Program Files\Python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "C:\Program Files\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\chatbot\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=8)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\chatbot\.venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\django\views\decorators\http.py", line 64, in inner
+    return func(request, *args, **kwargs)
+  File "C:\chatbot\CHAT\neuro\views.py", line 127, in chat_api
+    response = requests.post(
+  File "C:\chatbot\.venv\lib\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\chatbot\.venv\lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=8)
+ERROR 2026-01-05 22:28:52,565 basehttp 13516 2240 "POST /chat_api/ HTTP/1.1" 500 177325
+INFO 2026-01-05 22:29:11,028 autoreload 13516 16208 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 22:29:13,358 autoreload 9116 13676 Watching for file changes with StatReloader
+INFO 2026-01-05 22:29:16,464 basehttp 9116 10872 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 22:29:16,627 basehttp 9116 10872 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 22:29:16,895 basehttp 9116 10872 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 22:29:19,472 basehttp 9116 5000 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 22:29:19,510 basehttp 9116 5000 "GET /chat/ HTTP/1.1" 200 87042
+INFO 2026-01-05 22:29:31,134 basehttp 9116 5000 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 22:29:31,241 basehttp 9116 5000 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 22:29:31,361 basehttp 9116 5000 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 22:29:33,535 basehttp 9116 21052 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 22:29:33,578 basehttp 9116 21052 "GET /chat/ HTTP/1.1" 200 87042
+ERROR 2026-01-05 22:29:57,403 log 9116 21052 Service Unavailable: /chat_api/
+ERROR 2026-01-05 22:29:57,413 basehttp 9116 21052 "POST /chat_api/ HTTP/1.1" 503 34
+INFO 2026-01-05 22:32:53,245 autoreload 9116 13676 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2026-01-05 22:32:55,958 autoreload 21132 6704 Watching for file changes with StatReloader
+INFO 2026-01-05 22:33:20,408 autoreload 21132 6704 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 22:33:22,721 autoreload 13052 4540 Watching for file changes with StatReloader
+INFO 2026-01-05 22:33:26,170 basehttp 13052 10256 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 22:33:26,284 basehttp 13052 10256 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 22:33:26,513 basehttp 13052 10256 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 22:33:28,799 basehttp 13052 8656 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 22:33:28,840 basehttp 13052 8656 "GET /chat/ HTTP/1.1" 200 87042
+INFO 2026-01-05 22:33:49,777 basehttp 13052 8656 "POST /chat_api/ HTTP/1.1" 200 157
+ERROR 2026-01-05 22:34:32,236 log 13052 8656 Service Unavailable: /chat_api/
+ERROR 2026-01-05 22:34:32,244 basehttp 13052 8656 "POST /chat_api/ HTTP/1.1" 503 68
+INFO 2026-01-05 22:37:09,482 autoreload 6188 12732 Watching for file changes with StatReloader
+INFO 2026-01-05 22:38:01,397 basehttp 6188 17868 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 22:38:01,526 basehttp 6188 17868 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 22:38:01,805 basehttp 6188 17868 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 22:38:03,991 basehttp 6188 4312 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 22:38:04,048 basehttp 6188 4312 "GET /chat/ HTTP/1.1" 200 87042
+INFO 2026-01-05 22:38:35,678 basehttp 6188 4312 "POST /chat_api/ HTTP/1.1" 200 110
+INFO 2026-01-05 22:39:14,803 basehttp 6188 4312 "POST /chat_api/ HTTP/1.1" 200 297
+INFO 2026-01-05 22:40:20,173 autoreload 6188 12732 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 22:40:23,106 autoreload 18536 19816 Watching for file changes with StatReloader
+INFO 2026-01-05 22:40:57,227 autoreload 18536 19816 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 22:40:59,945 autoreload 15820 13276 Watching for file changes with StatReloader
+INFO 2026-01-05 22:42:05,319 autoreload 13360 7416 Watching for file changes with StatReloader
+INFO 2026-01-05 22:42:13,352 basehttp 13360 7544 "GET / HTTP/1.1" 302 0
+INFO 2026-01-05 22:42:13,467 basehttp 13360 7544 "GET /login/ HTTP/1.1" 200 15559
+WARNING 2026-01-05 22:42:13,753 basehttp 13360 7544 "GET /static/images/neuro-ai-logo.png HTTP/1.1" 404 1999
+INFO 2026-01-05 22:42:16,180 basehttp 13360 144 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-05 22:42:16,230 basehttp 13360 144 "GET /chat/ HTTP/1.1" 200 87042
+ERROR 2026-01-05 22:42:38,174 log 13360 144 Service Unavailable: /chat_api/
+ERROR 2026-01-05 22:42:38,187 basehttp 13360 144 "POST /chat_api/ HTTP/1.1" 503 89
+INFO 2026-01-05 23:02:11,335 autoreload 14164 19092 Watching for file changes with StatReloader
+INFO 2026-01-05 23:03:37,487 autoreload 14164 19092 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2026-01-05 23:03:39,294 autoreload 11696 14472 Watching for file changes with StatReloader
+INFO 2026-01-05 23:05:20,672 autoreload 11696 14472 C:\chatbot\chat\neuro\views.py changed, reloading.
+INFO 2026-01-05 23:05:22,712 autoreload 312 14368 Watching for file changes with StatReloader
+INFO 2026-01-05 23:05:29,938 autoreload 312 14368 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2026-01-05 23:05:31,508 autoreload 11040 1584 Watching for file changes with StatReloader
+INFO 2026-01-05 23:05:34,484 autoreload 11040 1584 C:\chatbot\chat\neuro\urls.py changed, reloading.
+INFO 2026-01-05 23:05:36,483 autoreload 20204 13760 Watching for file changes with StatReloader
+INFO 2026-01-05 23:05:42,867 autoreload 20204 13760 C:\chatbot\chat\chat\settings.py changed, reloading.
